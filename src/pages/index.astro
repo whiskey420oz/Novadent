@@ -1,0 +1,74 @@
+﻿---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReferenceText from '../components/ReferenceText.astro';
+import referenceSnapshot from '../data/reference-content.json';
+import { referenceAssets } from '../data/assets';
+
+const page =
+  referenceSnapshot.pages.find((item) => item.path === '/') ??
+  referenceSnapshot.pages[0];
+---
+
+<BaseLayout
+  title={page.title || 'NovaDent Labs Philippines'}
+  description={page.meta?.description || ''}
+>
+  <section class="hero hero-home section-shell">
+    <div class="hero-copy">
+      <p class="eyebrow">NovaDent Labs Philippines</p>
+      <h1>{page.headings?.h1?.[0] || page.title}</h1>
+      <p class="lede">
+        Digital dental laboratory services for crowns, implants, prosthetics,
+        and appliances.
+      </p>
+      <div class="actions">
+        <a class="button" href="/products">
+          Explore services
+        </a>
+        <a class="button button-quiet" href="/contact">
+          Contact us
+        </a>
+      </div>
+    </div>
+    {referenceAssets.scanner && (
+      <img
+        class="hero-image"
+        src={referenceAssets.scanner}
+        alt="NovaDent intraoral scanner"
+        width="720"
+        height="560"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+      />
+    )}
+    {referenceAssets.abstract && (
+      <img
+        class="hero-pattern"
+        src={referenceAssets.abstract}
+        alt=""
+        aria-hidden="true"
+      />
+    )}
+  </section>
+  <section class="feature-strip section-shell">
+    <div>
+      <span class="feature-number">01</span>
+      <strong>Digital workflows</strong>
+      <span>Built around clear case communication.</span>
+    </div>
+    <div>
+      <span class="feature-number">02</span>
+      <strong>Complete solutions</strong>
+      <span>Fixed, removable, implant, and appliance services.</span>
+    </div>
+    <div>
+      <span class="feature-number">03</span>
+      <strong>Practice support</strong>
+      <span>Resources for dental practices across the Philippines.</span>
+    </div>
+  </section>
+  <section class="section-shell reference-section homepage-content">
+    <ReferenceText page={page} />
+  </section>
+</BaseLayout>

@@ -1,0 +1,4849 @@
+{
+  "source": "Public image URLs found in sitemap page HTML",
+  "count": 694,
+  "downloaded": 686,
+  "assets": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/attributes.js",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@12.2.0/swiper-bundle.min.js",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205169135_novadentlabs.jpg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205169135_novadentlabs-2ab55f5f73.jpg",
+      "bytes": 649725,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205497439_Custom-tray-holding-a-functional-denture-impression.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205497439_Custom-tray-holding-a-functional-denture-impression-3f2a87278f.jpeg",
+      "bytes": 77913,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205498247_Isometric-forms-representing-digital-denture-production.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205498247_Isometric-forms-representing-digital-denture-production-d0b46196b4.jpeg",
+      "bytes": 58098,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205500043_Milled-PMMA-denture-beside-its-material-disc.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205500043_Milled-PMMA-denture-beside-its-material-disc-edf54bad2e.jpeg",
+      "bytes": 96942,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205521822_Isometric-platforms-supporting-a-bridge-across-a-gap.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205521822_Isometric-platforms-supporting-a-bridge-across-a-gap-8d0f660746.jpeg",
+      "bytes": 24373,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205524055_Dentist-checks-implant-bridge-framework-seating.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205524055_Dentist-checks-implant-bridge-framework-seating-02248b7d28.jpeg",
+      "bytes": 86497,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205536885_Retention-force-comparison-for-two-impression-methods.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205536885_Retention-force-comparison-for-two-impression-methods-27d8682d73.jpeg",
+      "bytes": 103706,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796205558564_Sequence-for-scanning-an-implant-bridge.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796205558564_Sequence-for-scanning-an-implant-bridge-63c1132988.jpeg",
+      "bytes": 99279,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796359063600_Triangular-mesh-plane-with-a-clean-transfer-path.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796359063600_Triangular-mesh-plane-with-a-clean-transfer-path-6bbed9e31d.jpeg",
+      "bytes": 40730,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796359142685_STL-triangles-corner-points-normals-and-file-scale.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796359142685_STL-triangles-corner-points-normals-and-file-scale-8567993951.jpeg",
+      "bytes": 112983,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796442392281_Abstract-isometric-digital-veneer-workflow-illustration.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796442392281_Abstract-isometric-digital-veneer-workflow-illustration-9717f05aa9.jpeg",
+      "bytes": 41622,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796442452754_Choosing-ceramic-and-thickness.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796442452754_Choosing-ceramic-and-thickness-6389207564.jpeg",
+      "bytes": 63798,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796442480776_Smile-design-2D-3D-and-what-the-lab-needs.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796442480776_Smile-design-2D-3D-and-what-the-lab-needs-4be98caaa2.jpeg",
+      "bytes": 119814,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796442513960_Porcelain-Fused-to-Zirconia-Crowns-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796442513960_Porcelain-Fused-to-Zirconia-Crowns-and-2-more-products-973400d390.jpeg",
+      "bytes": 87894,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796527211448_custom-implant-abutments.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1796527211448_custom-implant-abutments-d07cd63624.webp",
+      "bytes": 31278,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796527226919_Abstract-implant-crown-workflow-title-card.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796527226919_Abstract-implant-crown-workflow-title-card-7bdb4a96f8.jpeg",
+      "bytes": 39363,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796527265363_Complication-patterns-by-crown-retention-type.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796527265363_Complication-patterns-by-crown-retention-type-f32b4dcde8.jpeg",
+      "bytes": 95281,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796527287126_PFM-Crowns-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796527287126_PFM-Crowns-Restorations-and-2-more-products-582d8a2d16.jpeg",
+      "bytes": 73476,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796596964860_Geometric-illustration-of-a-dental-case-route.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796596964860_Geometric-illustration-of-a-dental-case-route-5e4f429aea.jpeg",
+      "bytes": 52719,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796597039880_Accepted-dental-case-files-and-their-uses.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796597039880_Accepted-dental-case-files-and-their-uses-5f14e3cc76.jpeg",
+      "bytes": 81432,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796597145332_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796597145332_Metal-Dental-Restorations-and-2-more-products-e88d0f3c17.jpeg",
+      "bytes": 90872,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796628488715_Abstract-denture-approval-to-processing-title-card.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796628488715_Abstract-denture-approval-to-processing-title-card-5f8ff36a96.jpeg",
+      "bytes": 47494,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796628564949_Digital-denture-try-ins.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796628564949_Digital-denture-try-ins-58dac56742.jpeg",
+      "bytes": 112893,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796628609465_Study-outcomes-for-denture-delivery-delays.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796628609465_Study-outcomes-for-denture-delivery-delays-554b699622.jpeg",
+      "bytes": 104839,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796628636043_Acrylic-Dentures-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796628636043_Acrylic-Dentures-and-2-more-products-837184e6a6.jpeg",
+      "bytes": 88459,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796807836582_Isometric-forms-suggesting-dental-bridge-material-choices.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796807836582_Isometric-forms-suggesting-dental-bridge-material-choices-bc71cc6f8f.jpeg",
+      "bytes": 44764,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796807909952_Fracture-load-ranges-across-three-zirconia-grades.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796807909952_Fracture-load-ranges-across-three-zirconia-grades-a7d4e2c73c.jpeg",
+      "bytes": 64088,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796807949117_Resin-and-fibre-reinforced-materials-mostly-for-provisional-and-adhesive-cases.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796807949117_Resin-and-fibre-reinforced-materials-mostly-for-provisional-and-adhesive-cases-4d6cbe6055.jpeg",
+      "bytes": 98713,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796807971457_Toronto-Bridge-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796807971457_Toronto-Bridge-Restorations-and-2-more-products-6fe29b6fb6.jpeg",
+      "bytes": 74077,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796889044145_Abstract-illustration-of-guided-veneer-preparation.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796889044145_Abstract-illustration-of-guided-veneer-preparation-165fead3d2.jpeg",
+      "bytes": 48150,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796889142578_Digital-scan-workflow-for-veneer-preparation-guides.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796889142578_Digital-scan-workflow-for-veneer-preparation-guides-8a9cc6ab3e.jpeg",
+      "bytes": 100893,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796889173555_Start-with-case-selection-because-it-decides-how-much-you-remove.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796889173555_Start-with-case-selection-because-it-decides-how-much-you-remove-f5b1411d2e.jpeg",
+      "bytes": 95242,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796889198234_All-on-X-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796889198234_All-on-X-Dental-Restorations-and-2-more-products-2a256c77a5.jpeg",
+      "bytes": 90305,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796973737028_Abstract-physical-and-digital-study-model-illustration.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796973737028_Abstract-physical-and-digital-study-model-illustration-e9d65446d1.jpeg",
+      "bytes": 50213,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796973791033_What-a-study-model-is-and-how-it-differs-from-a-working-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796973791033_What-a-study-model-is-and-how-it-differs-from-a-working-model-02d7985bbb.jpeg",
+      "bytes": 132497,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796973822998_Study-model-measurements-and-assessment-categories.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796973822998_Study-model-measurements-and-assessment-categories-f391dcb51f.jpeg",
+      "bytes": 110354,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1796973844543_All-on-X-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1796973844543_All-on-X-Dental-Restorations-and-2-more-products-db97d4a826.jpeg",
+      "bytes": 85611,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797063257387_all-on-x-dental-restorations.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1797063257387_all-on-x-dental-restorations-cc21eda25d.webp",
+      "bytes": 22084,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797063273648_Abstract-forms-representing-digital-dental-laboratory-workflows.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797063273648_Abstract-forms-representing-digital-dental-laboratory-workflows-e80f6301ce.jpeg",
+      "bytes": 52637,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797063314357_What-a-digital-dental-lab-does-differently.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797063314357_What-a-digital-dental-lab-does-differently-863d878b22.jpeg",
+      "bytes": 121043,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797063336241_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797063336241_Metal-Dental-Restorations-and-2-more-products-dec0d6e5a7.jpeg",
+      "bytes": 89911,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797130515813_ips-emax-restorations.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1797130515813_ips-emax-restorations-b0121b9c51.webp",
+      "bytes": 19700,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797130535072_Ceramic-onlay-beside-a-prepared-molar-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797130535072_Ceramic-onlay-beside-a-prepared-molar-model-7e98100141.jpeg",
+      "bytes": 214790,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797130578069_Cusp-coverage-thresholds-by-cavity-depth-and-wall-thickness.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797130578069_Cusp-coverage-thresholds-by-cavity-depth-and-wall-thickness-4dd1bdac5b.jpeg",
+      "bytes": 90060,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797215245430_Dentist-comparing-a-shade-guide-with-a-tooth.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797215245430_Dentist-comparing-a-shade-guide-with-a-tooth-47880fb6c6.jpeg",
+      "bytes": 157527,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797215293656_Steps-for-confirming-a-dental-shade-selection.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797215293656_Steps-for-confirming-a-dental-shade-selection-39df774608.jpeg",
+      "bytes": 129981,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797215315579_All-on-X-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797215315579_All-on-X-Dental-Restorations-and-2-more-products-f10d30bbf5.jpeg",
+      "bytes": 99539,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797298563086_Resin-dental-arch-model-in-a-digital-lab.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797298563086_Resin-dental-arch-model-in-a-digital-lab-1e2a1437ac.jpeg",
+      "bytes": 165333,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797298689149_Five-stages-from-scan-to-verified-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797298689149_Five-stages-from-scan-to-verified-model-3cb1640feb.jpeg",
+      "bytes": 122543,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797298812579_Why-the-model-belongs-with-your-digital-lab.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797298812579_Why-the-model-belongs-with-your-digital-lab-30124b62c7.jpeg",
+      "bytes": 83252,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797298942457_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797298942457_Metal-Dental-Restorations-and-2-more-products-e5bece00d6.jpeg",
+      "bytes": 83983,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797386030848_Dental-cast-being-digitized-in-a-laboratory-scanner.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797386030848_Dental-cast-being-digitized-in-a-laboratory-scanner-659dade838.jpeg",
+      "bytes": 141337,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797386086751_Three-stages-from-intraoral-scan-to-delivery.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797386086751_Three-stages-from-intraoral-scan-to-delivery-cce8a00c7e.jpeg",
+      "bytes": 109784,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797386121847_Choosing-the-material-for-the-indication.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797386121847_Choosing-the-material-for-the-indication-93df4bd148.jpeg",
+      "bytes": 66209,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797386147041_All-on-X-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797386147041_All-on-X-Dental-Restorations-and-2-more-products-b403ff0b3b.jpeg",
+      "bytes": 99150,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797473304508_Lithium-disilicate-crown-on-its-die.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797473304508_Lithium-disilicate-crown-on-its-die-95d993cd4f.jpeg",
+      "bytes": 153496,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797473474523_Where-e.max-is-the-right-call.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797473474523_Where-e-max-is-the-right-call-dc7b03617b.jpeg",
+      "bytes": 107832,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797473582621_Preparation-thickness-and-shade-the-two-things-the-lab-can-t-fix.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797473582621_Preparation-thickness-and-shade-the-two-things-the-lab-can-t-fix-16b8916754.jpeg",
+      "bytes": 109625,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797473636034_PFM-Crowns-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797473636034_PFM-Crowns-Restorations-and-2-more-products-498fcce9c9.jpeg",
+      "bytes": 81138,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797563426167_Custom-post-and-core-beside-prepared-tooth-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797563426167_Custom-post-and-core-beside-prepared-tooth-model-bcc6231a24.jpeg",
+      "bytes": 157112,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797563545480_Materials-and-what-they-mean-for-the-root.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797563545480_Materials-and-what-they-mean-for-the-root-53d25fa7c0.jpeg",
+      "bytes": 139482,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797643180674_Removable-implant-overdenture-beside-a-jaw-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797643180674_Removable-implant-overdenture-beside-a-jaw-model-833722c57e.jpeg",
+      "bytes": 167586,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797643300140_Choosing-the-attachment-system.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797643300140_Choosing-the-attachment-system-071df94766.jpeg",
+      "bytes": 81901,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797643368565_Recommended-implant-numbers-and-positions-by-jaw.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797643368565_Recommended-implant-numbers-and-positions-by-jaw-8943d6fa75.jpeg",
+      "bytes": 122337,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797643410472_Implant-Restoration-Bundle-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797643410472_Implant-Restoration-Bundle-and-2-more-products-853d5a9727.jpeg",
+      "bytes": 87150,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797644560848_Zirconia-crown-seated-on-a-preparation-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797644560848_Zirconia-crown-seated-on-a-preparation-model-ed2925df08.jpeg",
+      "bytes": 150189,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797644627747_Three-zirconia-types-compared-by-strength-and-translucency.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797644627747_Three-zirconia-types-compared-by-strength-and-translucency-33c8c5521a.jpeg",
+      "bytes": 122398,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797644659652_Prepare-for-the-material-not-just-the-tooth.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797644659652_Prepare-for-the-material-not-just-the-tooth-be8610eac4.jpeg",
+      "bytes": 73970,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797644686578_Zirconia-Crowns-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797644686578_Zirconia-Crowns-Restorations-and-2-more-products-446e74d930.jpeg",
+      "bytes": 88498,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797816117752_Digital-dental-laboratory-workstation-in-Quezon-City.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797816117752_Digital-dental-laboratory-workstation-in-Quezon-City-045fca5b52.jpeg",
+      "bytes": 133766,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797816233345_What-a-dental-lab-in-Quezon-City-should-mean-for-your-practice.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797816233345_What-a-dental-lab-in-Quezon-City-should-mean-for-your-practice-e66afdf56a.jpeg",
+      "bytes": 133271,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797816296563_Turnaround-and-delivery-planning-around-real-clinic-days.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797816296563_Turnaround-and-delivery-planning-around-real-clinic-days-a18f55a471.jpeg",
+      "bytes": 94279,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797816349862_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797816349862_Metal-Dental-Restorations-and-2-more-products-27ccfe7afe.jpeg",
+      "bytes": 82046,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797842731259_Dentist-and-technologist-assess-a-restoration.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797842731259_Dentist-and-technologist-assess-a-restoration-b2de860aae.jpeg",
+      "bytes": 185531,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797842843871_Turnaround-delivery-and-remakes-what-to-compare-in-the-Philippines.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797842843871_Turnaround-delivery-and-remakes-what-to-compare-in-the-Philippines-98be6de116.jpeg",
+      "bytes": 96477,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797842912768_Six-dental-case-types-a-lab-can-handle.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797842912768_Six-dental-case-types-a-lab-can-handle-12356878b2.jpeg",
+      "bytes": 121960,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797842950376_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797842950376_Metal-Dental-Restorations-and-2-more-products-a5d0b5c7a2.jpeg",
+      "bytes": 100185,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797892727406_custom-implant-abutments.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1797892727406_custom-implant-abutments-9195472bd9.webp",
+      "bytes": 31278,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797892808583_Implant-restoration-bundle-in-a-dental-laboratory.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797892808583_Implant-restoration-bundle-in-a-dental-laboratory-2df71b6559.jpeg",
+      "bytes": 152607,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797892872640_What-an-implant-lab-does-for-your-practice.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797892872640_What-an-implant-lab-does-for-your-practice-9bd91c6cfe.jpeg",
+      "bytes": 97130,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797892968475_Custom-Implant-Abutments-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797892968475_Custom-Implant-Abutments-and-2-more-products-7166f366f2.jpeg",
+      "bytes": 90861,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797969853258_Dentist-reviews-an-implant-restoration-setup.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797969853258_Dentist-reviews-an-implant-restoration-setup-1af9ffddf6.jpeg",
+      "bytes": 182427,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797969971617_Top-down-sequence-for-prosthetically-driven-implant-planning.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797969971617_Top-down-sequence-for-prosthetically-driven-implant-planning-b1be61150c.jpeg",
+      "bytes": 124979,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797970032510_Where-digital-workflows-help-and-where-they-need-checking.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797970032510_Where-digital-workflows-help-and-where-they-need-checking-053f5af675.jpeg",
+      "bytes": 94295,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1797970137100_Implant-Restoration-Bundle-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1797970137100_Implant-Restoration-Bundle-and-2-more-products-ed07710a7f.jpeg",
+      "bytes": 90797,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798048942266_Dentist-scanning-an-edentulous-arch.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798048942266_Dentist-scanning-an-edentulous-arch-874f948e87.jpeg",
+      "bytes": 171919,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798049057691_Mean-scan-deviation-across-three-oral-regions.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798049057691_Mean-scan-deviation-across-three-oral-regions-57ca69e95c.jpeg",
+      "bytes": 72629,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798049129537_Jaw-relation-and-esthetic-records.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798049129537_Jaw-relation-and-esthetic-records-d044fd5c49.jpeg",
+      "bytes": 126034,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798049225708_Acrylic-Dentures-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798049225708_Acrylic-Dentures-and-2-more-products-30044f65c1.jpeg",
+      "bytes": 92441,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798137303426_Prepared-posterior-abutments-on-a-dental-typodont.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798137303426_Prepared-posterior-abutments-on-a-dental-typodont-deda6acbc9.jpeg",
+      "bytes": 164288,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798137423274_Taper-targets-and-abutment-height-guidance.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798137423274_Taper-targets-and-abutment-height-guidance-8f5a3601fc.jpeg",
+      "bytes": 76481,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798137488456_Bridge-abutments-and-the-pontic-space.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798137488456_Bridge-abutments-and-the-pontic-space-0fc1782fbd.jpeg",
+      "bytes": 60573,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798137540652_PFM-Crowns-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798137540652_PFM-Crowns-Restorations-and-2-more-products-f708f174be.jpeg",
+      "bytes": 87408,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798202811840_Dentist-and-technologist-reviewing-a-dental-scan.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798202811840_Dentist-and-technologist-reviewing-a-dental-scan-9d9218cbf1.jpeg",
+      "bytes": 173378,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798202898440_Fixed-restoration-remake-rate-and-leading-causes.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798202898440_Fixed-restoration-remake-rate-and-leading-causes-d1038c1b34.jpeg",
+      "bytes": 116090,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798202947533_Planning-turnaround-around-your-appointment-book.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798202947533_Planning-turnaround-around-your-appointment-book-b5e80d5588.jpeg",
+      "bytes": 148693,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798202972164_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798202972164_Metal-Dental-Restorations-and-2-more-products-d5ff398185.jpeg",
+      "bytes": 87345,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798292643568_Dental-3D-printer-building-an-arch-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798292643568_Dental-3D-printer-building-an-arch-model-ff2235f77c.jpeg",
+      "bytes": 176733,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798292758252_Choosing-the-material-for-the-site.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798292758252_Choosing-the-material-for-the-site-2d4eebc572.jpeg",
+      "bytes": 68128,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798292836945_Comparison-of-three-digital-dental-workflows.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798292836945_Comparison-of-three-digital-dental-workflows-d68a3a4b81.jpeg",
+      "bytes": 115214,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798292890866_All-on-X-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798292890866_All-on-X-Dental-Restorations-and-2-more-products-ea87afc23f.jpeg",
+      "bytes": 92646,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798380909476_Dentist-and-technologist-reviewing-a-case-submission.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798380909476_Dentist-and-technologist-reviewing-a-case-submission-c25b26d6d1.jpeg",
+      "bytes": 179710,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798380994163_Four-categories-of-dental-laboratory-services.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798380994163_Four-categories-of-dental-laboratory-services-272dac88af.jpeg",
+      "bytes": 119703,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798381099756_Aesthetic-and-complex-case-support.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798381099756_Aesthetic-and-complex-case-support-827f8c9540.jpeg",
+      "bytes": 105116,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798381160546_Metal-Dental-Restorations-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798381160546_Metal-Dental-Restorations-and-2-more-products-e80ca64073.jpeg",
+      "bytes": 93440,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798469440555_Printed-dental-mock-up-seated-on-arch-cast.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798469440555_Printed-dental-mock-up-seated-on-arch-cast-6b0f6a5850.jpeg",
+      "bytes": 62278,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798469449467_Virtual-dental-wax-up-displayed-on-monitor.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798469449467_Virtual-dental-wax-up-displayed-on-monitor-3fd1c591d0.jpeg",
+      "bytes": 139538,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798469525460_Six-stages-from-records-to-final-restoration.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798469525460_Six-stages-from-records-to-final-restoration-b1cd5474f0.jpeg",
+      "bytes": 127860,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798469596588_Digital-Surgical-Guides-CTA.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798469596588_Digital-Surgical-Guides-CTA-7bbb952059.jpeg",
+      "bytes": 88818,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798517528380_Digital-surgical-guide-seated-on-dental-arch-model.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798517528380_Digital-surgical-guide-seated-on-dental-arch-model-ad7ceba1a4.jpeg",
+      "bytes": 157900,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798517616189_Choosing-tooth-mucosa-or-bone-support.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798517616189_Choosing-tooth-mucosa-or-bone-support-0ec9e6086f.jpeg",
+      "bytes": 69421,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798517671951_Offset-thickness-sleeves-windows-and-access.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798517671951_Offset-thickness-sleeves-windows-and-access-d32c0006a7.jpeg",
+      "bytes": 107218,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798517720430_Digital-Surgical-Guides-CTA.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798517720430_Digital-Surgical-Guides-CTA-3014c3fae5.jpeg",
+      "bytes": 85983,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798598170287_custom-bleaching-trays.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1798598170287_custom-bleaching-trays-b01c7f46f3.webp",
+      "bytes": 42068,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798598260589_Custom-impression-tray-on-a-clinic-work-surface.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798598260589_Custom-impression-tray-on-a-clinic-work-surface-b10ec02475.jpeg",
+      "bytes": 147633,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://media.ai-fast-cdn.com/blog-images/organization-72228/1798598413497_Custom-Impression-Trays-and-2-more-products.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/1798598413497_Custom-Impression-Trays-and-2-more-products-77e5ce2d94.jpeg",
+      "bytes": 100151,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://novadentlabs.ph/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/014daf3c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/014daf3c-a11dc3b3bb.webp",
+      "bytes": 56602,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0233587b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0233587b-f33065792b.webp",
+      "bytes": 37138,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0775f7f4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0775f7f4-48f9ee9613.webp",
+      "bytes": 48752,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/07942665.webp",
+      "status": "downloaded",
+      "file": "/reference-images/07942665-1c07f5dd00.webp",
+      "bytes": 56046,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0826bc44.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0826bc44-a437a2f03c.webp",
+      "bytes": 52240,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/098065b6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/098065b6-2bb043095e.webp",
+      "bytes": 54682,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0a4b2fcf.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0a4b2fcf-ebc7b400a6.webp",
+      "bytes": 40658,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0c1a78a6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0c1a78a6-d4884b881d.webp",
+      "bytes": 50542,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/0d6f2917.webp",
+      "status": "downloaded",
+      "file": "/reference-images/0d6f2917-07773fb14c.webp",
+      "bytes": 37882,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1090ca08.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1090ca08-d2d8aff134.webp",
+      "bytes": 58862,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/11.webp",
+      "status": "downloaded",
+      "file": "/reference-images/11-53352c99f3.webp",
+      "bytes": 66972,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/111.webp",
+      "status": "downloaded",
+      "file": "/reference-images/111-60915c64a9.webp",
+      "bytes": 79434,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/122e98bd.webp",
+      "status": "downloaded",
+      "file": "/reference-images/122e98bd-13c52cd88c.webp",
+      "bytes": 47216,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1378c5e8.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1378c5e8-62888e6690.webp",
+      "bytes": 44624,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/138071a.webp",
+      "status": "downloaded",
+      "file": "/reference-images/138071a-2af27b915e.webp",
+      "bytes": 59708,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/15fd54b8.webp",
+      "status": "downloaded",
+      "file": "/reference-images/15fd54b8-323a87faaa.webp",
+      "bytes": 54164,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1759e005.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1759e005-f160154ffb.webp",
+      "bytes": 54366,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/17b5f9be.webp",
+      "status": "downloaded",
+      "file": "/reference-images/17b5f9be-d4a7c1dd53.webp",
+      "bytes": 48402,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/17ea47c2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/17ea47c2-0f454ba0e6.webp",
+      "bytes": 22360,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/180e7d38.webp",
+      "status": "downloaded",
+      "file": "/reference-images/180e7d38-c03bffc8ce.webp",
+      "bytes": 51020,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/19ff31a8.webp",
+      "status": "downloaded",
+      "file": "/reference-images/19ff31a8-05320802a0.webp",
+      "bytes": 38886,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1a8abd69.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1a8abd69-6966568e89.webp",
+      "bytes": 35468,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1ae3506.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1ae3506-9a0755c681.webp",
+      "bytes": 49744,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1dcd2169.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1dcd2169-b71c408e2e.webp",
+      "bytes": 93562,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/1e38806e.webp",
+      "status": "downloaded",
+      "file": "/reference-images/1e38806e-48e7761a1c.webp",
+      "bytes": 52196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/20327440.webp",
+      "status": "downloaded",
+      "file": "/reference-images/20327440-5240a007d3.webp",
+      "bytes": 41144,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/20cde49d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/20cde49d-f9197262b7.webp",
+      "bytes": 18550,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/210d44c0.webp",
+      "status": "downloaded",
+      "file": "/reference-images/210d44c0-e1d718c951.webp",
+      "bytes": 54446,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/230d45d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/230d45d-3dffdb80fa.webp",
+      "bytes": 24444,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/272fe080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/272fe080-dad021bcaa.webp",
+      "bytes": 26552,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/27d631fb.webp",
+      "status": "downloaded",
+      "file": "/reference-images/27d631fb-220378d434.webp",
+      "bytes": 40874,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/29161a94.webp",
+      "status": "downloaded",
+      "file": "/reference-images/29161a94-9f2d4c3b70.webp",
+      "bytes": 68658,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/2adc5a6d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/2adc5a6d-8e7a2fc801.webp",
+      "bytes": 48816,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/2be3adc.webp",
+      "status": "downloaded",
+      "file": "/reference-images/2be3adc-4a93308c98.webp",
+      "bytes": 60032,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/2e9ff3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/2e9ff3-3e06b2fb7f.webp",
+      "bytes": 46892,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/3209a9ee.webp",
+      "status": "downloaded",
+      "file": "/reference-images/3209a9ee-19aa55d253.webp",
+      "bytes": 48864,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/32ddc9cf.webp",
+      "status": "downloaded",
+      "file": "/reference-images/32ddc9cf-474568f8e7.webp",
+      "bytes": 31462,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/364cb54e.webp",
+      "status": "downloaded",
+      "file": "/reference-images/364cb54e-5273be553a.webp",
+      "bytes": 53562,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/383d1314.webp",
+      "status": "downloaded",
+      "file": "/reference-images/383d1314-a47a00af6a.webp",
+      "bytes": 52154,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/394bd2cc.webp",
+      "status": "downloaded",
+      "file": "/reference-images/394bd2cc-2f59dcaf76.webp",
+      "bytes": 56476,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/3a61e201.webp",
+      "status": "downloaded",
+      "file": "/reference-images/3a61e201-c361bbb8f3.webp",
+      "bytes": 38086,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/3bc243b9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/3bc243b9-cea6068faa.webp",
+      "bytes": 31472,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/3e7f94.webp",
+      "status": "downloaded",
+      "file": "/reference-images/3e7f94-90fd07b22b.webp",
+      "bytes": 46392,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/404f7d45.webp",
+      "status": "downloaded",
+      "file": "/reference-images/404f7d45-c336f97c87.webp",
+      "bytes": 62624,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/414da0a2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/414da0a2-49f1c364ae.webp",
+      "bytes": 41836,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/421a495f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/421a495f-08edae7407.webp",
+      "bytes": 60140,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/42447a99.webp",
+      "status": "downloaded",
+      "file": "/reference-images/42447a99-e1630e9c2a.webp",
+      "bytes": 48704,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/429484a3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/429484a3-be4e5f1007.webp",
+      "bytes": 82418,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/43ebc34c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/43ebc34c-8dfa74e1f0.webp",
+      "bytes": 52982,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/45ccf1a3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/45ccf1a3-2ee339f6bb.webp",
+      "bytes": 49568,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/48551c69.webp",
+      "status": "downloaded",
+      "file": "/reference-images/48551c69-33e2fb72ed.webp",
+      "bytes": 61310,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/4943b169.webp",
+      "status": "downloaded",
+      "file": "/reference-images/4943b169-a2c749808c.webp",
+      "bytes": 48584,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/4a52cde2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/4a52cde2-16323f4b8c.webp",
+      "bytes": 52502,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/4c90a985.webp",
+      "status": "downloaded",
+      "file": "/reference-images/4c90a985-8a4eafa5cc.webp",
+      "bytes": 26876,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/4e49fdbb.webp",
+      "status": "downloaded",
+      "file": "/reference-images/4e49fdbb-3f40691953.webp",
+      "bytes": 41674,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/514930c4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/514930c4-8435221078.webp",
+      "bytes": 19180,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/523da7c2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/523da7c2-3897f9a87c.webp",
+      "bytes": 39076,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/525a7d59.webp",
+      "status": "downloaded",
+      "file": "/reference-images/525a7d59-4e26c3fb03.webp",
+      "bytes": 60556,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/53f750cc.webp",
+      "status": "downloaded",
+      "file": "/reference-images/53f750cc-094d1c4650.webp",
+      "bytes": 34636,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/54653a67.webp",
+      "status": "downloaded",
+      "file": "/reference-images/54653a67-538afdfa22.webp",
+      "bytes": 37520,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/54ae2e56.webp",
+      "status": "downloaded",
+      "file": "/reference-images/54ae2e56-809c5805d6.webp",
+      "bytes": 33608,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/552142b2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/552142b2-00c18af297.webp",
+      "bytes": 48010,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/568569d5.webp",
+      "status": "downloaded",
+      "file": "/reference-images/568569d5-6dcf53bd7b.webp",
+      "bytes": 46858,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/5a5cfa33.webp",
+      "status": "downloaded",
+      "file": "/reference-images/5a5cfa33-d1c1bf963b.webp",
+      "bytes": 50574,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/5a8c66e9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/5a8c66e9-36ae4e3798.webp",
+      "bytes": 85684,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/5b8e2cc6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/5b8e2cc6-c969377725.webp",
+      "bytes": 63102,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/5e285d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/5e285d-4a7e64249a.webp",
+      "bytes": 49866,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/5f798ed.webp",
+      "status": "downloaded",
+      "file": "/reference-images/5f798ed-d03e5ce736.webp",
+      "bytes": 56382,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/60f7789b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/60f7789b-18eed95258.webp",
+      "bytes": 25292,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6159db91.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6159db91-7c01a6d350.webp",
+      "bytes": 49096,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/66732e4f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/66732e4f-9a56bc585a.webp",
+      "bytes": 67872,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e523d90e7b3d83f49ae109_img-25205.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e523d90e7b3d83f49ae109_img-25205-a51c0a9998.webp",
+      "bytes": 21498,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e523edfdcd4afe55e3c0da_img-25206.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e523edfdcd4afe55e3c0da_img-25206-541a1cba31.webp",
+      "bytes": 12916,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e52402b1faa5773f9e2335_img-25207.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e52402b1faa5773f9e2335_img-25207-da6785dbdb.webp",
+      "bytes": 17532,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e52414cfb95312421ba3ed_img-25208.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e52414cfb95312421ba3ed_img-25208-92ae76dd53.webp",
+      "bytes": 10452,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e5242a9d515010497d2036_img-25209.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e5242a9d515010497d2036_img-25209-2c832eab00.webp",
+      "bytes": 8326,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e65641f507c35d19f910af_img-252019.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e65641f507c35d19f910af_img-252019-2f29915a6d.webp",
+      "bytes": 20570,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e656550dea2bff0e801827_img-252020.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e656550dea2bff0e801827_img-252020-61b0b848c7.webp",
+      "bytes": 20566,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e6566d4cb9a4e4d27520e9_img-252021.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e6566d4cb9a4e4d27520e9_img-252021-98a2eb11e7.webp",
+      "bytes": 38476,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e6567ec053be54acf4a9b3_img-252022.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e6567ec053be54acf4a9b3_img-252022-c7b22bde34.webp",
+      "bytes": 11808,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e66274ef50eb0fceec2cda_img-252026.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e66274ef50eb0fceec2cda_img-252026-01ba4ff6c8.webp",
+      "bytes": 69382,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e699610b7e21a8cfec13d7_img-252029.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e699610b7e21a8cfec13d7_img-252029-3c2c1b0ea1.webp",
+      "bytes": 15104,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e6997a6e725a5b5c565cf4_img-252030.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e6997a6e725a5b5c565cf4_img-252030-4af60a3e6d.webp",
+      "bytes": 15770,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e69991cc75bb517e4e5c56_img-252031.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e69991cc75bb517e4e5c56_img-252031-ae31df134f.webp",
+      "bytes": 16240,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e699b944e2839d1dd646df_img-252032.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e699b944e2839d1dd646df_img-252032-ae4f9698b1.webp",
+      "bytes": 9790,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e699cc02fd942b06b0d527_img-252033.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e699cc02fd942b06b0d527_img-252033-b6a6189e64.webp",
+      "bytes": 17574,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e699e17881261bf3ed656d_img-252034.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e699e17881261bf3ed656d_img-252034-76b7f755ee.webp",
+      "bytes": 12904,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e75b49391282b39729fc29_img-252038.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e75b49391282b39729fc29_img-252038-11212910f6.webp",
+      "bytes": 21802,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e75b4d919a14b652203764_img-252039.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e75b4d919a14b652203764_img-252039-4c11bfce19.webp",
+      "bytes": 27488,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e777af50a3af8b4c633782_img-252048.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e777af50a3af8b4c633782_img-252048-42aad48ba2.webp",
+      "bytes": 13658,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e777c0b7504a844273611b_img-252049.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e777c0b7504a844273611b_img-252049-05f440a665.webp",
+      "bytes": 10772,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e777d4e1e6351693f23e47_img-252050.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e777d4e1e6351693f23e47_img-252050-04ecb8de23.webp",
+      "bytes": 16122,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e777e683a0e6d8f7d4d6d3_img-252051.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e777e683a0e6d8f7d4d6d3_img-252051-e7386c8351.webp",
+      "bytes": 8980,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e777fb999c5d5186afdc29_img-252052.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e777fb999c5d5186afdc29_img-252052-a6a6764356.webp",
+      "bytes": 24590,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e7780b6c5a9598b72727f2_img-252053.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e7780b6c5a9598b72727f2_img-252053-0d4c5c424a.webp",
+      "bytes": 20154,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e8de070c5491a0ce8250db_img-252074.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e8de070c5491a0ce8250db_img-252074-4597854bb4.webp",
+      "bytes": 25416,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e8de835290d4da0c035014_img-252075.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e8de835290d4da0c035014_img-252075-e641cd9933.webp",
+      "bytes": 14530,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e8de9c7f42db50fabb3702_img-252077.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e8de9c7f42db50fabb3702_img-252077-bf9baef7cb.webp",
+      "bytes": 10850,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/68e8dea10ddd8a39f2904325_img-252076.webp",
+      "status": "downloaded",
+      "file": "/reference-images/68e8dea10ddd8a39f2904325_img-252076-e9204e7b04.webp",
+      "bytes": 27330,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69035fb704b41cc87457e8b3_img-252001.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69035fb704b41cc87457e8b3_img-252001-476e22cac4.webp",
+      "bytes": 85994,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69035fc26ec6579674212930_img-252003.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69035fc26ec6579674212930_img-252003-08982cdfc4.webp",
+      "bytes": 72304,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69036bb8a1c2a9fafe5f37dd_img-252004.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69036bb8a1c2a9fafe5f37dd_img-252004-11af8ccf72.webp",
+      "bytes": 19700,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69036bd1b74ee938a663fe46_img-252005.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69036bd1b74ee938a663fe46_img-252005-c33696dff9.webp",
+      "bytes": 10978,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69036ed6753c7b4907e0fd91_img-252006.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69036ed6753c7b4907e0fd91_img-252006-e1094bd933.webp",
+      "bytes": 19792,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69036ee1b06743512a27a0da_img-252007.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69036ee1b06743512a27a0da_img-252007-d66a523e20.webp",
+      "bytes": 13662,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69037023da693398d5a78b50_img-252008.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69037023da693398d5a78b50_img-252008-3b362fca17.webp",
+      "bytes": 43666,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69037088ec977abb6e5f6c3b_img-252009.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69037088ec977abb6e5f6c3b_img-252009-fedcc75b2e.webp",
+      "bytes": 70110,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69037121f6a17daa97a5d999_img-252010.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69037121f6a17daa97a5d999_img-252010-d14df20e7b.webp",
+      "bytes": 73078,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903722bb5d5a137db098da5_img-252011.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903722bb5d5a137db098da5_img-252011-b716618446.webp",
+      "bytes": 73544,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69037f8620f58094154ab005_img-252014.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69037f8620f58094154ab005_img-252014-d00d6a2a27.webp",
+      "bytes": 56418,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/690386e7041b19b6fc63af6b_img-252016.webp",
+      "status": "downloaded",
+      "file": "/reference-images/690386e7041b19b6fc63af6b_img-252016-f2202bb35e.webp",
+      "bytes": 11006,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69038d07b59b3981b19efa57_img-252017.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69038d07b59b3981b19efa57_img-252017-8a343a727e.webp",
+      "bytes": 16090,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903979db081ff7ff5562044_img-252018.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903979db081ff7ff5562044_img-252018-9d8c3ce5e9.webp",
+      "bytes": 43442,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903990a4ccc1a9eed33a2d1_img-252019.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903990a4ccc1a9eed33a2d1_img-252019-d265e0a781.webp",
+      "bytes": 38578,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903998b6af0751e9c6351d5_img-252020.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903998b6af0751e9c6351d5_img-252020-acef7f34ad.webp",
+      "bytes": 22438,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69039a1d0107d11a5d8d7ab8_img-252021.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69039a1d0107d11a5d8d7ab8_img-252021-3c224b9322.webp",
+      "bytes": 56494,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69039f1d634d5a356550eeb5_img-252022.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69039f1d634d5a356550eeb5_img-252022-e2501a3af6.webp",
+      "bytes": 31194,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a03c230a0b9ebb48e062_img-252023.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a03c230a0b9ebb48e062_img-252023-6e12ee1ce5.webp",
+      "bytes": 22084,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a181b3f0ccfdc86102bf_img-252024.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a181b3f0ccfdc86102bf_img-252024-fecf64dcf8.webp",
+      "bytes": 31278,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a1eb4243327a098cc93d_img-252025.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a1eb4243327a098cc93d_img-252025-91cada607c.webp",
+      "bytes": 12652,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a2687225c37f9dc05e78_img-252026.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a2687225c37f9dc05e78_img-252026-72c355c67a.webp",
+      "bytes": 25974,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a2d9b55876e0b9089da7_img-252027.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a2d9b55876e0b9089da7_img-252027-0809da5b0d.webp",
+      "bytes": 23432,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a51c1308706d71f9e5e3_img-252028.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a51c1308706d71f9e5e3_img-252028-489ee485a7.webp",
+      "bytes": 40208,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a5aba2d86fff5dc191c7_img-252029.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a5aba2d86fff5dc191c7_img-252029-e6fc1f4578.webp",
+      "bytes": 18514,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a5f85e6ce4ad97e5c455_img-252030.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a5f85e6ce4ad97e5c455_img-252030-6346ffbb5e.webp",
+      "bytes": 33862,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a65c8fcd47789042571b_img-252031.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a65c8fcd47789042571b_img-252031-6f109d7d1b.webp",
+      "bytes": 21026,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a6c0909780516257865d_img-252032.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a6c0909780516257865d_img-252032-452d2c6008.webp",
+      "bytes": 53908,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6903a7184443fd9d4d69cf71_img-252033.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6903a7184443fd9d4d69cf71_img-252033-0f1d084c68.webp",
+      "bytes": 42068,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/693bfe88eeea6b64a1e0b51a_img-2520156.webp",
+      "status": "downloaded",
+      "file": "/reference-images/693bfe88eeea6b64a1e0b51a_img-2520156-add92eb536.webp",
+      "bytes": 241082,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/693c05580f2dbe51a432badc_blog-252001.webp",
+      "status": "downloaded",
+      "file": "/reference-images/693c05580f2dbe51a432badc_blog-252001-38b7021ad6.webp",
+      "bytes": 25108,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/693c05710a48b36913a9f336_blog-252002.webp",
+      "status": "downloaded",
+      "file": "/reference-images/693c05710a48b36913a9f336_blog-252002-5a08355ece.webp",
+      "bytes": 9362,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/693c058da31b3711de06c83f_blog-252003.webp",
+      "status": "downloaded",
+      "file": "/reference-images/693c058da31b3711de06c83f_blog-252003-fa292d3196.webp",
+      "bytes": 24440,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69cf7cd735eec14d104045ff_chart-2520-6-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69cf7cd735eec14d104045ff_chart-2520-6-a678167c51.webp",
+      "bytes": 30838,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69cf7fe703f49e2a87757a62_chart-2520-7-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69cf7fe703f49e2a87757a62_chart-2520-7-9edae0c2bb.webp",
+      "bytes": 34732,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69cf869c62c4aeedd728a780_blog.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69cf869c62c4aeedd728a780_blog-9fb699a279.webp",
+      "bytes": 43270,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d5553da09a8a9847e0291b_blg-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d5553da09a8a9847e0291b_blg-1-43cd5549a4.webp",
+      "bytes": 54050,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d558493be7d4ffefb38420_blg-2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d558493be7d4ffefb38420_blg-2-deaafc87c3.webp",
+      "bytes": 37790,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d55adfca555fb943f79256_blg-3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d55adfca555fb943f79256_blg-3-95ef47751d.webp",
+      "bytes": 55258,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d61158543cf39129868086_dental.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d61158543cf39129868086_dental-b140e727b1.webp",
+      "bytes": 30986,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d7d8384c62a4a69281dc56_blog01.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d7d8384c62a4a69281dc56_blog01-dec75bc42e.webp",
+      "bytes": 67834,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69d7dd86283b0c1c319f4b81_blog03.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69d7dd86283b0c1c319f4b81_blog03-d6938bedcd.webp",
+      "bytes": 87516,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69e131cd745e98e9201ffbd5_pfm.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69e131cd745e98e9201ffbd5_pfm-0ed4ac8709.webp",
+      "bytes": 18102,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69e131db04ae525a748ec68b_dental-2520-1-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69e131db04ae525a748ec68b_dental-2520-1-12cb1e3905.webp",
+      "bytes": 69070,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69e131e6243ea104c5ab565b_cad.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69e131e6243ea104c5ab565b_cad-3ad38c43a0.webp",
+      "bytes": 49456,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69ef953af77b5f49d85dff4e_acrylic-vs-flexible-dentures.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69ef953af77b5f49d85dff4e_acrylic-vs-flexible-dentures-3e7524efb8.webp",
+      "bytes": 34366,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69ef95737de9f7c560f7d0b4_partial-dentures-front-teeth.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69ef95737de9f7c560f7d0b4_partial-dentures-front-teeth-b288589c1b.webp",
+      "bytes": 22916,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69ef959ad62d4037f5aadc7d_what-is-a-denture-reline.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69ef959ad62d4037f5aadc7d_what-is-a-denture-reline-22944951b9.webp",
+      "bytes": 52606,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69f0ef5de4fa395435bf09bf_image1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69f0ef5de4fa395435bf09bf_image1-dd87ff29fb.webp",
+      "bytes": 73528,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/69f0f1c754e8220eaccb954a_2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/69f0f1c754e8220eaccb954a_2-8f1335a18b.webp",
+      "bytes": 80708,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a0ef75c033270b8a90a381b_emergence-profile-implant.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a0ef75c033270b8a90a381b_emergence-profile-implant-b25ae0a6c2.webp",
+      "bytes": 71634,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a3262e971bd70539276b6a5_122.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a3262e971bd70539276b6a5_122-bc430ea8a6.webp",
+      "bytes": 33772,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32dbe175e7662002759b7b_multi-unit-abutment-guide.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32dbe175e7662002759b7b_multi-unit-abutment-guide-e2384e2015.webp",
+      "bytes": 74994,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32dbf9804f253cc9736772_how-to-clean-mouth-guard.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32dbf9804f253cc9736772_how-to-clean-mouth-guard-604456d192.webp",
+      "bytes": 73222,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32dc1f805e5bafc6355bee_tmj-splint-vs-night-guard.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32dc1f805e5bafc6355bee_tmj-splint-vs-night-guard-a0dbe5fd66.webp",
+      "bytes": 73228,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32e4891f0791469e8bd391_implants1-2520-1-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32e4891f0791469e8bd391_implants1-2520-1-5e5e0d7233.webp",
+      "bytes": 61072,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32e6c0268b974b242cca95_zygomatic-implants.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32e6c0268b974b242cca95_zygomatic-implants-8f4e967a65.webp",
+      "bytes": 88284,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32e81438cac2f883cf1909_cosmetic1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32e81438cac2f883cf1909_cosmetic1-caec3862bd.webp",
+      "bytes": 93114,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32e9c61f0791469e8dc570_dental1-2520-1-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32e9c61f0791469e8dc570_dental1-2520-1-898c01ded2.webp",
+      "bytes": 80584,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32eb1a38cac2f883d03b41_wear.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32eb1a38cac2f883d03b41_wear-ee05b58b7a.webp",
+      "bytes": 72288,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32ed636fb2865a9027b8e5_whiten1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32ed636fb2865a9027b8e5_whiten1-e6d6798e3e.webp",
+      "bytes": 71892,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32ed8675e76620027cfbff_complex1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32ed8675e76620027cfbff_complex1-859166d2d4.webp",
+      "bytes": 57880,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32ee525f48b5f655ee2f7f_arch1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32ee525f48b5f655ee2f7f_arch1-5212f5a1fc.webp",
+      "bytes": 78944,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a32f219cd8126f2295f4fd4_emax.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a32f219cd8126f2295f4fd4_emax-8792b97d6e.webp",
+      "bytes": 90128,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a73198b000d30bd0112cc72_dental-2520hygienist-2520vs-2520dentist_-2520delegation-2520for-2520implants-2520-2526-2520restorative.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a73198b000d30bd0112cc72_dental-2520hygienist-2520vs-2520dentist_-2520delegation-2520for-2520implants-2520-2526-2520restorative-8ee16418a7.webp",
+      "bytes": 62638,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a7319b202672ac31cae92ac_how-2520long-2520does-2520a-2520dental-2520bridge-2520last_-2520real-life-2520lifespan-2520in-2520australia.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a7319b202672ac31cae92ac_how-2520long-2520does-2520a-2520dental-2520bridge-2520last_-2520real-life-2520lifespan-2520in-2520australia-fa2e4e11f9.webp",
+      "bytes": 18328,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a7326f67bb536ad26575bd9_what-2520is-2520a-2520dental-2520bone-2520graft-2520rebuilding_-2520prosthetic-first-2520implant-2520guide.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a7326f67bb536ad26575bd9_what-2520is-2520a-2520dental-2520bone-2520graft-2520rebuilding_-2520prosthetic-first-2520implant-2520guide-3b8b9708a0.webp",
+      "bytes": 51144,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a73279457fba0c09aa6b716_wash-2520impression-2520denture-2520accuracy_-2520chairside-25e2-2580-2593lab-2520protocol-2520nsw-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a73279457fba0c09aa6b716_wash-2520impression-2520denture-2520accuracy_-2520chairside-25e2-2580-2593lab-2520protocol-2520nsw-1-27f3b415c6.webp",
+      "bytes": 26166,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a7327b1af031b65a1437791_wash-2520impression-2520denture-2520accuracy_-2520chairside-25e2-2580-2593lab-2520protocol-2520nsw.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a7327b1af031b65a1437791_wash-2520impression-2520denture-2520accuracy_-2520chairside-25e2-2580-2593lab-2520protocol-2520nsw-a5d7ee7ef8.webp",
+      "bytes": 48944,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a7327d49a70e0e1df24c28e_digital-2520dentistry-2520lab-2520partners_-2520cut-2520crown-2520-2526-2520implant-2520remakes-2520in-2520nsw.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a7327d49a70e0e1df24c28e_digital-2520dentistry-2520lab-2520partners_-2520cut-2520crown-2520-2526-2520implant-2520remakes-2520in-2520nsw-f4531e7539.webp",
+      "bytes": 76050,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a7328039a70e0e1df24e285_teeth-2520-1-.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a7328039a70e0e1df24e285_teeth-2520-1-d9440d252e.webp",
+      "bytes": 38998,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6a73281c7bb536ad2657ff90_crown-2520prep-2520in-2520a-2520scanner-first-2520workflow-2520_-2520novadent-2520labs.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6a73281c7bb536ad2657ff90_crown-2520prep-2520in-2520a-2520scanner-first-2520workflow-2520_-2520novadent-2520labs-b45ab0cca3.webp",
+      "bytes": 45002,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89cac03d4941318f9e9ee_how-to-find-a-premium-dental-lab.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89cac03d4941318f9e9ee_how-to-find-a-premium-dental-lab-f111648aae.webp",
+      "bytes": 53656,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89cac81f1e8bba9faaf36_dr-sanad-al-murayati-novadent-labs.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89cac81f1e8bba9faaf36_dr-sanad-al-murayati-novadent-labs-13d34df601.webp",
+      "bytes": 42074,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89cad0eaee74e9c52a496_dental-implant-care-and-maintenance.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89cad0eaee74e9c52a496_dental-implant-care-and-maintenance-8bc5201053.webp",
+      "bytes": 51254,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e943bca7b954ed1be66_occlusal-splint.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e943bca7b954ed1be66_occlusal-splint-2cbe3e9b01.webp",
+      "bytes": 17266,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e9454fa41f2970a411d_screw-retained-vs-cemented-implant-crowns.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e9454fa41f2970a411d_screw-retained-vs-cemented-implant-crowns-b84bddad05.webp",
+      "bytes": 30330,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e94b9efd86758ad063a_full-mouth-rehabilitation.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e94b9efd86758ad063a_full-mouth-rehabilitation-b98c07e19b.webp",
+      "bytes": 35856,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e94bf243bbfa85194a8_how-much-is-invisalign-cost.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e94bf243bbfa85194a8_how-much-is-invisalign-cost-6e5b7538b7.webp",
+      "bytes": 27584,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e9522f36acbe13dee27_teeth-restoration.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e9522f36acbe13dee27_teeth-restoration-f7124bfd8c.webp",
+      "bytes": 37634,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e9554fa41f2970a4140_teeth-grinding.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e9554fa41f2970a4140_teeth-grinding-769009ec0c.webp",
+      "bytes": 17386,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac89e95dcea881a02a70622_zirconia-crown-thickness-guidelines.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac89e95dcea881a02a70622_zirconia-crown-thickness-guidelines-c4affc8478.webp",
+      "bytes": 19210,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2988f8fcd5eb732b098_nd-573690e276dde552948555ddb96aa58e0514ff09-1-40c2a0.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2988f8fcd5eb732b098_nd-573690e276dde552948555ddb96aa58e0514ff09-1-40c2a0-ca8c2e5f28.webp",
+      "bytes": 101016,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a298c9477dfb66e2d556_nd-placeholder-image-2-b6ccad.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a298c9477dfb66e2d556_nd-placeholder-image-2-b6ccad-15f014cd45.webp",
+      "bytes": 15222,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a299fc0d9f77ea4027ed_nd-placeholder-image-1-b92233.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a299fc0d9f77ea4027ed_nd-placeholder-image-1-b92233-f1de6bbdca.webp",
+      "bytes": 7614,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a29a2b1827414ffa5b23_nd-placeholder-image-28-b6ccf9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a29a2b1827414ffa5b23_nd-placeholder-image-28-b6ccf9-6218aace8b.webp",
+      "bytes": 16356,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a29ae4710c4432efae9b_nd-placeholder-image-5-b6cceb.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a29ae4710c4432efae9b_nd-placeholder-image-5-b6cceb-520a32410d.webp",
+      "bytes": 16120,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a4b9efd86758ad8d8d_nd-caf29790-1c8cb4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a4b9efd86758ad8d8d_nd-caf29790-1c8cb4-5da530bd60.webp",
+      "bytes": 49448,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a551e860cffd37330e_nd-blog02-b711e3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a551e860cffd37330e_nd-blog02-b711e3-69dad4455e.webp",
+      "bytes": 116098,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a7f509c4ead7aa4199_nd-chart-9-0fe3e9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a7f509c4ead7aa4199_nd-chart-9-0fe3e9-8c47af1ecf.webp",
+      "bytes": 108650,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a82b1827414ffa6271_nd-7a526e06-3e22ed.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a82b1827414ffa6271_nd-7a526e06-3e22ed-e831bba7e8.webp",
+      "bytes": 111024,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a89873b6bc7b436cfd_nd-68cd522a-1080e9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a89873b6bc7b436cfd_nd-68cd522a-1080e9-8e89f77567.webp",
+      "bytes": 35670,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a90eaee74e9c5483aa_nd-99ddeca0-1c8cae.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a90eaee74e9c5483aa_nd-99ddeca0-1c8cae-be58917268.webp",
+      "bytes": 36156,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a981f1e8bba9fd4c89_nd-e36e0d72-a52ca3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a981f1e8bba9fd4c89_nd-e36e0d72-a52ca3-85ac178e68.webp",
+      "bytes": 100488,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a99ddfa5159a1ea4cb_nd-3-0fe3de.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a99ddfa5159a1ea4cb_nd-3-0fe3de-7268fe8390.webp",
+      "bytes": 92418,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a9c9477dfb66e2d96b_nd-d655de1a-40bfdd.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a9c9477dfb66e2d96b_nd-d655de1a-40bfdd-b7f1935cfa.webp",
+      "bytes": 31576,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2a9f7debcb80b86167d_nd-img-02-6076ee.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2a9f7debcb80b86167d_nd-img-02-6076ee-20ab762493.webp",
+      "bytes": 33634,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2ab5a8f897c14f48f2c_nd-dental-bridge-vs-implant-0fe3db.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2ab5a8f897c14f48f2c_nd-dental-bridge-vs-implant-0fe3db-52265a21cf.webp",
+      "bytes": 87062,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2ac7b952c2222504c25_nd-dental-implant-procedure-0fe3e6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2ac7b952c2222504c25_nd-dental-implant-procedure-0fe3e6-7d67a7a2eb.webp",
+      "bytes": 84626,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2ac81f1e8bba9fd4eb7_nd-chart-10-842f45.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2ac81f1e8bba9fd4eb7_nd-chart-10-842f45-9bed58c850.webp",
+      "bytes": 81460,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/6ac8a2ace4710c4432efb84c_nd-immediate-load-implants-842f29.webp",
+      "status": "downloaded",
+      "file": "/reference-images/6ac8a2ace4710c4432efb84c_nd-immediate-load-implants-842f29-c5e040c5a0.webp",
+      "bytes": 83442,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/725bb3c0.webp",
+      "status": "downloaded",
+      "file": "/reference-images/725bb3c0-06052068a2.webp",
+      "bytes": 46484,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/76660477.webp",
+      "status": "downloaded",
+      "file": "/reference-images/76660477-40649405d9.webp",
+      "bytes": 46820,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/76e48d33.webp",
+      "status": "downloaded",
+      "file": "/reference-images/76e48d33-5e1b6e34fb.webp",
+      "bytes": 55364,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/7e13da58.webp",
+      "status": "downloaded",
+      "file": "/reference-images/7e13da58-bfd1e4959d.webp",
+      "bytes": 49110,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/7e1b2746.webp",
+      "status": "downloaded",
+      "file": "/reference-images/7e1b2746-de22792cfc.webp",
+      "bytes": 34244,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/803f6d61.jpeg",
+      "status": "downloaded",
+      "file": "/reference-images/803f6d61-65b94fa120.jpeg",
+      "bytes": 94550,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8067edd5.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8067edd5-567c98068a.webp",
+      "bytes": 57338,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/84.webp",
+      "status": "downloaded",
+      "file": "/reference-images/84-65fdd5831c.webp",
+      "bytes": 110938,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/87af6af4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/87af6af4-afe87d805a.webp",
+      "bytes": 43140,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/87c45936.webp",
+      "status": "downloaded",
+      "file": "/reference-images/87c45936-a677a33cf2.webp",
+      "bytes": 22858,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8a322699.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8a322699-f4742219ba.webp",
+      "bytes": 40198,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8adc8b63.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8adc8b63-4fd73982a6.webp",
+      "bytes": 55562,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8c8f0697.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8c8f0697-103daea7b8.webp",
+      "bytes": 47422,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8e44844c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8e44844c-fe394a5631.webp",
+      "bytes": 48642,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/8e9a8a66.webp",
+      "status": "downloaded",
+      "file": "/reference-images/8e9a8a66-064774b157.webp",
+      "bytes": 51080,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/908c5e83.webp",
+      "status": "downloaded",
+      "file": "/reference-images/908c5e83-c62fdceadf.webp",
+      "bytes": 55434,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/90a1c16e.webp",
+      "status": "downloaded",
+      "file": "/reference-images/90a1c16e-c667e5c4ae.webp",
+      "bytes": 47584,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/9226ea97.webp",
+      "status": "downloaded",
+      "file": "/reference-images/9226ea97-f4ad9af16e.webp",
+      "bytes": 36420,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/936ec5b9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/936ec5b9-6312830634.webp",
+      "bytes": 49316,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/94313c9d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/94313c9d-b819837874.webp",
+      "bytes": 55776,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/943f7481.webp",
+      "status": "downloaded",
+      "file": "/reference-images/943f7481-11ce624143.webp",
+      "bytes": 48714,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/96f962ba.webp",
+      "status": "downloaded",
+      "file": "/reference-images/96f962ba-e2fe66da63.webp",
+      "bytes": 46710,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/979dd544.webp",
+      "status": "downloaded",
+      "file": "/reference-images/979dd544-93dc2d0b4c.webp",
+      "bytes": 65690,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/98393a1a.webp",
+      "status": "downloaded",
+      "file": "/reference-images/98393a1a-07824a4396.webp",
+      "bytes": 56676,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/99280a4f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/99280a4f-c987276ac7.webp",
+      "bytes": 48458,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/9c1268f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/9c1268f-34ef931a26.webp",
+      "bytes": 39402,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/9ecc2238.webp",
+      "status": "downloaded",
+      "file": "/reference-images/9ecc2238-6590a3d260.webp",
+      "bytes": 52088,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a05e0e44.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a05e0e44-089f19981b.webp",
+      "bytes": 36132,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a07dddd1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a07dddd1-239528abff.webp",
+      "bytes": 36688,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a2020279.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a2020279-22f420c284.webp",
+      "bytes": 54814,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a3005c33.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a3005c33-b97c571907.webp",
+      "bytes": 38394,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a5083050.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a5083050-615571a310.webp",
+      "bytes": 36372,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a53d83cd.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a53d83cd-59fc2d6af0.webp",
+      "bytes": 39574,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a6a4e2ea.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a6a4e2ea-5711adf7f3.webp",
+      "bytes": 33578,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a8351ca3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a8351ca3-b040fbb093.webp",
+      "bytes": 40196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/a8fa021b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/a8fa021b-fe0d274a87.webp",
+      "bytes": 54648,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aaaed7d9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/aaaed7d9-59d0a2968f.webp",
+      "bytes": 42278,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ab570c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/ab570c-77a12d12b2.webp",
+      "bytes": 66660,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ae0bdf.webp",
+      "status": "downloaded",
+      "file": "/reference-images/ae0bdf-6abded04b8.webp",
+      "bytes": 46244,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/af723643.webp",
+      "status": "downloaded",
+      "file": "/reference-images/af723643-a1acbec709.webp",
+      "bytes": 62654,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/af77ab89.webp",
+      "status": "downloaded",
+      "file": "/reference-images/af77ab89-a250409412.webp",
+      "bytes": 36136,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aoralscan-203-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/aoralscan-203-p-500-ad39c73309.png",
+      "bytes": 10530,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aoralscan-203.png",
+      "status": "downloaded",
+      "file": "/reference-images/aoralscan-203-f88183ace1.png",
+      "bytes": 44340,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aoralscan-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/aoralscan-p-500-2ffb250791.avif",
+      "bytes": 7809,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aoralscan-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/aoralscan-p-800-c4fcbafb92.avif",
+      "bytes": 11008,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/aoralscan.avif",
+      "status": "downloaded",
+      "file": "/reference-images/aoralscan-11c94430b6.avif",
+      "bytes": 12001,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/arch2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/arch2-8fd431d6de.webp",
+      "bytes": 61596,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/arch3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/arch3-7c28ab47b1.webp",
+      "bytes": 53196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/arrow.svg",
+      "status": "downloaded",
+      "file": "/reference-images/arrow-0ce6aa97f6.svg",
+      "bytes": 992,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/australia-wide-service.svg",
+      "status": "downloaded",
+      "file": "/reference-images/australia-wide-service-2acbdff586.svg",
+      "bytes": 13348,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/b2a442b2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/b2a442b2-d0f22dd436.webp",
+      "bytes": 63374,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/b4f4d5.webp",
+      "status": "downloaded",
+      "file": "/reference-images/b4f4d5-343a6a4ba8.webp",
+      "bytes": 64122,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/b5696771.webp",
+      "status": "downloaded",
+      "file": "/reference-images/b5696771-7b4bc52c29.webp",
+      "bytes": 52720,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/b77e02b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/b77e02b-f1eb895429.webp",
+      "bytes": 29352,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/b9eed7d1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/b9eed7d1-ee05133f7c.webp",
+      "bytes": 27990,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ba5e4442.webp",
+      "status": "downloaded",
+      "file": "/reference-images/ba5e4442-ec039b2253.webp",
+      "bytes": 45852,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/background-two.png",
+      "status": "downloaded",
+      "file": "/reference-images/background-two-54dcb92c1b.png",
+      "bytes": 9940,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/badge.png",
+      "status": "downloaded",
+      "file": "/reference-images/badge-0fb218b291.png",
+      "bytes": 9387,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/banner-20is-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/banner-20is-p-1080-d08c662733.avif",
+      "bytes": 33414,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/banner-20is-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/banner-20is-p-500-62c4817e42.avif",
+      "bytes": 12914,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/banner-20is-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/banner-20is-p-800-ad6ba88098.avif",
+      "bytes": 23083,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/banner-20is.avif",
+      "status": "downloaded",
+      "file": "/reference-images/banner-20is-1644b2b200.avif",
+      "bytes": 54262,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/bd2843ac.webp",
+      "status": "downloaded",
+      "file": "/reference-images/bd2843ac-a166b80798.webp",
+      "bytes": 50396,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/bd94eea5.webp",
+      "status": "downloaded",
+      "file": "/reference-images/bd94eea5-8225457289.webp",
+      "bytes": 47952,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/bg-20element.webp",
+      "status": "downloaded",
+      "file": "/reference-images/bg-20element-19e34beec0.webp",
+      "bytes": 101818,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/black-20friday-20badge-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/black-20friday-20badge-p-500-6fcc40bae6.png",
+      "bytes": 31562,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/black-20friday-20badge.png",
+      "status": "downloaded",
+      "file": "/reference-images/black-20friday-20badge-b67f07dd6d.png",
+      "bytes": 35123,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/bncc-20svg.svg",
+      "status": "downloaded",
+      "file": "/reference-images/bncc-20svg-f19dbe85ef.svg",
+      "bytes": 510,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/budget-20and-20long-20term-20roi-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/budget-20and-20long-20term-20roi-p-500-c1b2fce3d3.avif",
+      "bytes": 3686,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/budget-20and-20long-20term-20roi.avif",
+      "status": "downloaded",
+      "file": "/reference-images/budget-20and-20long-20term-20roi-10c7130991.avif",
+      "bytes": 4717,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800-20-1-.avif",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-20-1-5499b8db6a.avif",
+      "bytes": 73689,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800-20-1-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-20-1-p-1080-2326e5a62f.avif",
+      "bytes": 54824,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800-20-1-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-20-1-p-500-f479c462a2.avif",
+      "bytes": 23180,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800-20-1-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-20-1-p-800-b76be7b8d6.avif",
+      "bytes": 38757,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-p-500-d6d241773e.png",
+      "bytes": 15067,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/carestream-20cs-203800.png",
+      "status": "downloaded",
+      "file": "/reference-images/carestream-20cs-203800-07494a4ef8.png",
+      "bytes": 59258,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cbd0427.webp",
+      "status": "downloaded",
+      "file": "/reference-images/cbd0427-2e8a9ee4d3.webp",
+      "bytes": 41340,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cerec-20primescan-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/cerec-20primescan-p-500-314f62a8e4.png",
+      "bytes": 12817,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cerec-20primescan.png",
+      "status": "downloaded",
+      "file": "/reference-images/cerec-20primescan-3433246cee.png",
+      "bytes": 41052,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/complex2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/complex2-5d0ea571b8.webp",
+      "bytes": 66186,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/complex3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/complex3-a5eaf74395.webp",
+      "bytes": 70450,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cosmetic2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/cosmetic2-d608551dd5.webp",
+      "bytes": 52156,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cosmetic3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/cosmetic3-bac7a89c60.webp",
+      "bytes": 57952,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/cosmetic4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/cosmetic4-c13b9fed69.webp",
+      "bytes": 59138,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d17140e0.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d17140e0-288f702b79.webp",
+      "bytes": 56494,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d3becc83.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d3becc83-e6136540fd.webp",
+      "bytes": 44176,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d40e27fb.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d40e27fb-8b22588082.webp",
+      "bytes": 73662,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d4a5198d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d4a5198d-9fc1a33997.webp",
+      "bytes": 59428,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d4c7a9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d4c7a9-32d6589170.webp",
+      "bytes": 52246,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/d7013821.webp",
+      "status": "downloaded",
+      "file": "/reference-images/d7013821-2f02f0e7d0.webp",
+      "bytes": 19256,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/db2561ba.webp",
+      "status": "downloaded",
+      "file": "/reference-images/db2561ba-19c8e5cd51.webp",
+      "bytes": 49830,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/de004b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/de004b-dd41de79ff.webp",
+      "bytes": 41570,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/deal-20image-1.avif",
+      "status": "downloaded",
+      "file": "/reference-images/deal-20image-1-79ff4767d7.avif",
+      "bytes": 7687,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/deal-20image-p-500-1.avif",
+      "status": "downloaded",
+      "file": "/reference-images/deal-20image-p-500-1-cc93eda656.avif",
+      "bytes": 6234,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/deal-20image-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/deal-20image-p-500-069c3957f6.avif",
+      "bytes": 8161,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/deal-20image.avif",
+      "status": "downloaded",
+      "file": "/reference-images/deal-20image-e7eb74afc8.avif",
+      "bytes": 8589,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/deal-20image.png",
+      "status": "downloaded",
+      "file": "/reference-images/deal-20image-6311493fac.png",
+      "bytes": 414168,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/debb032d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/debb032d-436541532c.webp",
+      "bytes": 43672,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental-appliances-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental-appliances-1-baaaabaed9.webp",
+      "bytes": 30914,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental-appliances-2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental-appliances-2-b7812b6854.webp",
+      "bytes": 20716,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental-appliances-3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental-appliances-3-009b06887c.webp",
+      "bytes": 26684,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental-appliances-4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental-appliances-4-297f5c5cd2.webp",
+      "bytes": 20192,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental-laboratory-sydney.svg",
+      "status": "downloaded",
+      "file": "/reference-images/dental-laboratory-sydney-99f9bb32c5.svg",
+      "bytes": 11437,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental2-e70dc11f34.webp",
+      "bytes": 23648,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dental3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/dental3-fd96b6b36c.webp",
+      "bytes": 18504,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dot-wave-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/dot-wave-p-500-2348adccf9.png",
+      "bytes": 52699,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/dot-wave.png",
+      "status": "downloaded",
+      "file": "/reference-images/dot-wave-dcf2b510e7.png",
+      "bytes": 131146,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/download.svg",
+      "status": "downloaded",
+      "file": "/reference-images/download-4605f90b2c.svg",
+      "bytes": 1610,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/e4535f1b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/e4535f1b-29705ec5ce.webp",
+      "bytes": 39688,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/e557227f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/e557227f-bc7e86f5d1.webp",
+      "bytes": 37032,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/e9670a40.webp",
+      "status": "downloaded",
+      "file": "/reference-images/e9670a40-42405b4bf0.webp",
+      "bytes": 55238,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/e98aaa57.webp",
+      "status": "downloaded",
+      "file": "/reference-images/e98aaa57-e255e3e3fe.webp",
+      "bytes": 80104,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ease-20of-20use-20and-20training-20requirements-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ease-20of-20use-20and-20training-20requirements-p-500-245be02746.avif",
+      "bytes": 4503,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ease-20of-20use-20and-20training-20requirements.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ease-20of-20use-20and-20training-20requirements-ad4da45b13.avif",
+      "bytes": 6591,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/eb0b238d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/eb0b238d-d8c762b2f3.webp",
+      "bytes": 67408,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ecde5610.webp",
+      "status": "downloaded",
+      "file": "/reference-images/ecde5610-615e558268.webp",
+      "bytes": 56730,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/eed63edf.webp",
+      "status": "downloaded",
+      "file": "/reference-images/eed63edf-e2aa3c6354.webp",
+      "bytes": 58858,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ef772d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/ef772d-b0344dd321.webp",
+      "bytes": 67342,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/efd92639.webp",
+      "status": "downloaded",
+      "file": "/reference-images/efd92639-b0d186832b.webp",
+      "bytes": 54062,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/emax1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/emax1-766c0b5b40.webp",
+      "bytes": 82554,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/emax2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/emax2-8d6961c6d5.webp",
+      "bytes": 44664,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/f1d8f905.webp",
+      "status": "downloaded",
+      "file": "/reference-images/f1d8f905-b5e445d9fa.webp",
+      "bytes": 20702,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/f333874d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/f333874d-e0a0dcd14a.webp",
+      "bytes": 20336,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/f70fd0fb.webp",
+      "status": "downloaded",
+      "file": "/reference-images/f70fd0fb-3a82045ebf.webp",
+      "bytes": 43328,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/f9912ec5.webp",
+      "status": "downloaded",
+      "file": "/reference-images/f9912ec5-c38dc0121e.webp",
+      "bytes": 53002,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/f9aaea87.webp",
+      "status": "downloaded",
+      "file": "/reference-images/f9aaea87-d708753d81.webp",
+      "bytes": 46112,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fa4abf62.webp",
+      "status": "downloaded",
+      "file": "/reference-images/fa4abf62-47b993a742.webp",
+      "bytes": 43816,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fe1c719f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/fe1c719f-e1da3aba0f.webp",
+      "bytes": 35196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/featured-image.webp",
+      "status": "downloaded",
+      "file": "/reference-images/featured-image-78409affa4.webp",
+      "bytes": 92218,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fis-20image-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/fis-20image-p-1080-be2ae34d5a.avif",
+      "bytes": 19424,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fis-20image-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/fis-20image-p-500-28fac38b8f.avif",
+      "bytes": 6963,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fis-20image-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/fis-20image-p-800-c3e9567b3d.avif",
+      "bytes": 13441,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fis-20image.avif",
+      "status": "downloaded",
+      "file": "/reference-images/fis-20image-749a275871.avif",
+      "bytes": 23869,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/fixed-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/fixed-1-8aa25d5e13.webp",
+      "bytes": 14244,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/founder-20image.avif",
+      "status": "downloaded",
+      "file": "/reference-images/founder-20image-9223334318.avif",
+      "bytes": 42656,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/icon-20one.png",
+      "status": "downloaded",
+      "file": "/reference-images/icon-20one-7f175a9a57.png",
+      "bytes": 322,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/icon.png",
+      "status": "downloaded",
+      "file": "/reference-images/icon-44c556ddad.png",
+      "bytes": 536,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-20-e2-80-94-20bleaching-20trays.png",
+      "status": "downloaded",
+      "file": "/reference-images/image-20-e2-80-94-20bleaching-20trays-efaab7aded.png",
+      "bytes": 91485,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-20lavel-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/image-20lavel-p-1080-e2f36fca5f.avif",
+      "bytes": 16035,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-20lavel-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/image-20lavel-p-500-735c56635a.avif",
+      "bytes": 6170,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-20lavel-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/image-20lavel-p-800-ad02d39aec.avif",
+      "bytes": 11104,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-20lavel.avif",
+      "status": "downloaded",
+      "file": "/reference-images/image-20lavel-3ae8339eb4.avif",
+      "bytes": 19280,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/image-one.png",
+      "status": "downloaded",
+      "file": "/reference-images/image-one-2bd8b88d72.png",
+      "bytes": 10164,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2010.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2010-e969de2cee.webp",
+      "bytes": 102192,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20104.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20104-14be74f758.webp",
+      "bytes": 209172,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20106.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20106-77406a1822.webp",
+      "bytes": 36544,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20108.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20108-d3efc2fe24.webp",
+      "bytes": 13472,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2011-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2011-p-500-7b00a3b5ca.webp",
+      "bytes": 3378,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2011.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2011-498fb3f408.webp",
+      "bytes": 9570,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20112.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20112-e51c00a941.webp",
+      "bytes": 13448,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20113.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20113-ce8fc23598.webp",
+      "bytes": 76346,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20117.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20117-e8ac8aa8fe.webp",
+      "bytes": 100786,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2012-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2012-p-500-e4e6f79d23.webp",
+      "bytes": 12816,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2012.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2012-a04f9bb8f5.webp",
+      "bytes": 47762,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20128.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20128-f648a94311.webp",
+      "bytes": 149066,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20129.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20129-65a00b0131.webp",
+      "bytes": 37426,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-1-2d1f1c745e.webp",
+      "bytes": 43980,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-p-1080-2ca4024b92.webp",
+      "bytes": 25230,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013-p-500-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-p-500-1-1827fcedcc.webp",
+      "bytes": 10886,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-p-500-d65e2208b0.webp",
+      "bytes": 8488,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-p-800-00381dfbcc.webp",
+      "bytes": 17846,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2013.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2013-3f1e01c934.webp",
+      "bytes": 31734,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20130.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20130-7f9a79a9be.webp",
+      "bytes": 152194,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20131.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20131-5346b4c7c8.webp",
+      "bytes": 94884,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20132.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20132-b62b03a8fc.webp",
+      "bytes": 88590,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20134.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20134-ed9efde774.webp",
+      "bytes": 132388,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2014-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2014-p-1080-6a01c16fe1.webp",
+      "bytes": 30166,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2014-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2014-p-500-0fb436576b.webp",
+      "bytes": 13152,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2014-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2014-p-800-be08b9856b.webp",
+      "bytes": 21730,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2014.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2014-8fa768427c.webp",
+      "bytes": 56418,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20142.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20142-4c77580d8d.webp",
+      "bytes": 34368,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20143.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20143-7dfbfca89d.webp",
+      "bytes": 38928,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20144.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20144-c43edb63e8.webp",
+      "bytes": 38140,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20145.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20145-b0bcdc5c57.webp",
+      "bytes": 43480,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20148-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20148-p-1080-285ac828f2.webp",
+      "bytes": 27602,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20148-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20148-p-500-7f208f7fa9.webp",
+      "bytes": 11392,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20148-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20148-p-800-91b1e2c8e0.webp",
+      "bytes": 19690,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20148.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20148-4769689580.webp",
+      "bytes": 41402,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2015-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2015-1-be72313469.webp",
+      "bytes": 98394,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2015-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2015-p-1080-4108f4fdf0.webp",
+      "bytes": 44840,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2015-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2015-p-500-0baf3f52ec.webp",
+      "bytes": 16598,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2015-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2015-p-800-75ccb00659.webp",
+      "bytes": 31710,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2015.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2015-a8a33b593b.webp",
+      "bytes": 94022,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20153.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20153-e605170cd5.webp",
+      "bytes": 100878,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20154-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20154-p-500-f5ae93ea54.webp",
+      "bytes": 15212,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20154-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20154-p-800-d634486167.webp",
+      "bytes": 27196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20154.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20154-b36fff36ba.webp",
+      "bytes": 47092,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20157.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20157-8d733414b8.webp",
+      "bytes": 49382,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-20158.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-20158-7dee8bfd2a.webp",
+      "bytes": 17170,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2036-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2036-1-bd73b23ba4.webp",
+      "bytes": 37212,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2036.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2036-16c1c4c700.webp",
+      "bytes": 47338,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2037.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2037-912745b506.webp",
+      "bytes": 31046,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2041.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2041-9041ef25cb.webp",
+      "bytes": 36862,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2042.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2042-ef18538aad.webp",
+      "bytes": 31584,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2043.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2043-98b9e30dee.webp",
+      "bytes": 48708,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2044.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2044-0692ef7e64.webp",
+      "bytes": 33250,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2045.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2045-18280ceb5c.webp",
+      "bytes": 31374,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2046.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2046-fc3e2679a6.webp",
+      "bytes": 14308,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-205.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-205-abbfb6d16c.webp",
+      "bytes": 21498,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2058.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2058-601457a0c5.webp",
+      "bytes": 95406,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2061.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2061-fc8e690da1.webp",
+      "bytes": 98122,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2067.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2067-71c1923749.webp",
+      "bytes": 69632,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2083.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2083-b65f904cfb.webp",
+      "bytes": 289508,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2086.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2086-3b35af141c.webp",
+      "bytes": 190308,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/img-2087.webp",
+      "status": "downloaded",
+      "file": "/reference-images/img-2087-5ad82c4e4a.webp",
+      "bytes": 244164,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/implant-20and-20restorative-20workflow-20compatibility-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/implant-20and-20restorative-20workflow-20compatibility-p-500-5e6dff601f.avif",
+      "bytes": 4733,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/implant-20and-20restorative-20workflow-20compatibility.avif",
+      "status": "downloaded",
+      "file": "/reference-images/implant-20and-20restorative-20workflow-20compatibility-1ec69dd02f.avif",
+      "bytes": 6376,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/implants-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/implants-1-e1f41a03a8.webp",
+      "bytes": 14458,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/implants-2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/implants-2-fbb628c392.webp",
+      "bytes": 30476,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/implants2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/implants2-3f00440908.webp",
+      "bytes": 9828,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/intraoral-20scan-20quality-20checklist-p-1080.png",
+      "status": "downloaded",
+      "file": "/reference-images/intraoral-20scan-20quality-20checklist-p-1080-2d6204dd24.png",
+      "bytes": 299001,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/intraoral-20scan-20quality-20checklist-p-1600.png",
+      "status": "downloaded",
+      "file": "/reference-images/intraoral-20scan-20quality-20checklist-p-1600-210dc3bed0.png",
+      "bytes": 609844,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/intraoral-20scan-20quality-20checklist-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/intraoral-20scan-20quality-20checklist-p-500-f64db16a0e.png",
+      "bytes": 76012,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/intraoral-20scan-20quality-20checklist-p-800.png",
+      "status": "downloaded",
+      "file": "/reference-images/intraoral-20scan-20quality-20checklist-p-800-2624e68152.png",
+      "bytes": 177415,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/intraoral-20scan-20quality-20checklist.png",
+      "status": "downloaded",
+      "file": "/reference-images/intraoral-20scan-20quality-20checklist-54efde2e10.png",
+      "bytes": 1589230,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ioas-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ioas-p-1080-0f8f39b789.avif",
+      "bytes": 23740,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ioas-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ioas-p-500-e807ed9965.avif",
+      "bytes": 9732,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ioas-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ioas-p-800-c39f9f951c.avif",
+      "bytes": 17156,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/ioas.avif",
+      "status": "downloaded",
+      "file": "/reference-images/ioas-dbc92bc577.avif",
+      "bytes": 30252,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-p-1080-ef3b5a9003.avif",
+      "bytes": 21114,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner-p-1600.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-p-1600-3ab0c1f8b2.avif",
+      "bytes": 33184,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner-p-2000.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-p-2000-d04cf42ae0.avif",
+      "bytes": 43468,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-p-500-fe563d0404.avif",
+      "bytes": 11006,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-p-800-27bb6d0045.avif",
+      "bytes": 16495,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/isc-20banner.avif",
+      "status": "downloaded",
+      "file": "/reference-images/isc-20banner-9b4b650b42.avif",
+      "bytes": 61379,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/itero-20element-20flex-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/itero-20element-20flex-p-500-4a37305fd4.png",
+      "bytes": 16365,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/itero-20element-20flex.png",
+      "status": "downloaded",
+      "file": "/reference-images/itero-20element-20flex-a7a198cbe3.png",
+      "bytes": 55556,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/lab-20compatibility-20and-20digital-20workflow-20support-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/lab-20compatibility-20and-20digital-20workflow-20support-p-500-c310025ef9.avif",
+      "bytes": 4001,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/lab-20compatibility-20and-20digital-20workflow-20support.avif",
+      "status": "downloaded",
+      "file": "/reference-images/lab-20compatibility-20and-20digital-20workflow-20support-0d10a1814d.avif",
+      "bytes": 5778,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2001.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2001-70092edcd4.webp",
+      "bytes": 5090,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2002.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2002-832bcbddc3.webp",
+      "bytes": 7352,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2003.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2003-d79a8e8e8d.webp",
+      "bytes": 1344,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2004.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2004-ec43e7aa76.webp",
+      "bytes": 2606,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2005.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2005-17e5e4ef76.webp",
+      "bytes": 2862,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2006.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2006-4e098e45c8.webp",
+      "bytes": 2316,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2007.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2007-088b9699d3.webp",
+      "bytes": 6164,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2008-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2008-p-500-0b28d7d73a.webp",
+      "bytes": 10426,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2008.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2008-5c171a9682.webp",
+      "bytes": 14290,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2009.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2009-92ec6b1c01.webp",
+      "bytes": 6046,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2010.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2010-a55c181546.webp",
+      "bytes": 6148,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/logo-2011.webp",
+      "status": "downloaded",
+      "file": "/reference-images/logo-2011-c31f459678.webp",
+      "bytes": 4682,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit-20i900-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/medit-20i900-p-500-0481da17b0.png",
+      "bytes": 16820,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit-20i900.png",
+      "status": "downloaded",
+      "file": "/reference-images/medit-20i900-5ce97936f4.png",
+      "bytes": 51947,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/medit-p-1080-eac53da818.avif",
+      "bytes": 24940,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/medit-p-500-a2ef1727bb.avif",
+      "bytes": 11548,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/medit-p-800-452367a42b.avif",
+      "bytes": 19479,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/medit.avif",
+      "status": "downloaded",
+      "file": "/reference-images/medit-fadbfb64d5.avif",
+      "bytes": 28384,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/mouth-guard.webp",
+      "status": "downloaded",
+      "file": "/reference-images/mouth-guard-2fc1067a1a.webp",
+      "bytes": 22960,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/mouth-guard2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/mouth-guard2-90f456fe48.webp",
+      "bytes": 72594,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/mouth.webp",
+      "status": "downloaded",
+      "file": "/reference-images/mouth-c58d255b58.webp",
+      "bytes": 23522,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/multi-unit.webp",
+      "status": "downloaded",
+      "file": "/reference-images/multi-unit-4aaf88d30e.webp",
+      "bytes": 62988,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/multi-unit2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/multi-unit2-b8f6ec78e2.webp",
+      "bytes": 85122,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-bg-header-product-template-5ab4b6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-bg-header-product-template-5ab4b6-ffec761f89.webp",
+      "bytes": 95544,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-box-on-green-3bd4c9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-box-on-green-3bd4c9-c8747a2dda.webp",
+      "bytes": 161908,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-dsc05264-0d0f26-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-dsc05264-0d0f26-p-1080-59c47cace1.webp",
+      "bytes": 25894,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-dsc05264-0d0f26-p-1600.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-dsc05264-0d0f26-p-1600-8871eb7b12.webp",
+      "bytes": 39714,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-dsc05264-0d0f26-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-dsc05264-0d0f26-p-500-cc87a9d720.webp",
+      "bytes": 10334,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-dsc05264-0d0f26-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-dsc05264-0d0f26-p-800-a07f78f5c7.webp",
+      "bytes": 17978,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-dsc05264-0d0f26.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-dsc05264-0d0f26-03f8e73958.webp",
+      "bytes": 46200,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-frame-2087327279-912c2b-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-frame-2087327279-912c2b-p-500-5c8b8c1c8a.webp",
+      "bytes": 6168,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-frame-2087327279-912c2b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-frame-2087327279-912c2b-0de3bf1b55.webp",
+      "bytes": 7360,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-frame-2087327285-0734a4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-frame-2087327285-0734a4-2c22afa52e.webp",
+      "bytes": 210776,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-frame-2087327297-cb34f6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-frame-2087327297-cb34f6-ef4fa2f941.webp",
+      "bytes": 9654,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-frame-2087327298-effc90.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-frame-2087327298-effc90-e02c7d67e1.webp",
+      "bytes": 12988,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-1-bc431c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-1-bc431c-efa28b9964.webp",
+      "bytes": 96852,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-123-5a5a51-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-123-5a5a51-p-1080-4f35e7559e.webp",
+      "bytes": 60598,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-123-5a5a51-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-123-5a5a51-p-500-83ba00b5dc.webp",
+      "bytes": 17368,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-123-5a5a51-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-123-5a5a51-p-800-a251c5cd35.webp",
+      "bytes": 37772,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-123-5a5a51.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-123-5a5a51-cb8c903704.webp",
+      "bytes": 80014,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-127-f647ef.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-127-f647ef-5cda8814d4.webp",
+      "bytes": 98758,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-133-426631.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-133-426631-401af45f43.webp",
+      "bytes": 115004,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-147-0aeade.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-147-0aeade-e3768d3dda.webp",
+      "bytes": 126954,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-15-9c0523.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-15-9c0523-c1fa019f06.webp",
+      "bytes": 131938,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-17-52107f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-17-52107f-80f82d1dd1.webp",
+      "bytes": 144482,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-18-3685ee-p-1080.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-18-3685ee-p-1080-a4a889c1ea.webp",
+      "bytes": 75014,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-18-3685ee-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-18-3685ee-p-500-fee734433a.webp",
+      "bytes": 25144,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-18-3685ee-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-18-3685ee-p-800-f9e1ff8c8b.webp",
+      "bytes": 49578,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-18-3685ee.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-18-3685ee-092bb76f1b.webp",
+      "bytes": 85386,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-2-b8c5b7.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-2-b8c5b7-988fdd0bbf.webp",
+      "bytes": 106088,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-28-dc5cef.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-28-dc5cef-bce3df9f35.webp",
+      "bytes": 65860,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-3-91baf9.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-3-91baf9-9fb479927e.webp",
+      "bytes": 72492,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-35-b91a2a.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-35-b91a2a-68b59a8a23.webp",
+      "bytes": 72166,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-4-8dc98b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-4-8dc98b-e9d2c6487d.webp",
+      "bytes": 218074,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-40-5c5dff.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-40-5c5dff-1ebdb2f189.webp",
+      "bytes": 118548,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-47-256004.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-47-256004-f2601f3a36.webp",
+      "bytes": 136752,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-59-cadfe4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-59-cadfe4-f8e86a801a.webp",
+      "bytes": 81568,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-70-2d0e9a.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-70-2d0e9a-10be0e52ad.webp",
+      "bytes": 96708,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-72-371423.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-72-371423-93076f6fc9.webp",
+      "bytes": 81002,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-82-bf0c0b.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-82-bf0c0b-c85aacdf83.webp",
+      "bytes": 112644,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-84-8fc8ee.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-84-8fc8ee-1c326ca0b8.webp",
+      "bytes": 95852,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-92-46e313.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-92-46e313-2674aefbe7.webp",
+      "bytes": 89196,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img-98-30c06c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img-98-30c06c-b2b29366e1.webp",
+      "bytes": 94630,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img01-ee67e6.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img01-ee67e6-c5c5a15eb8.webp",
+      "bytes": 8436,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img02-4658da.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img02-4658da-6429aab142.webp",
+      "bytes": 112274,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img03-ad18ae.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img03-ad18ae-a4466945c2.webp",
+      "bytes": 96894,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-img04-08fe45.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-img04-08fe45-1d0d92279f.webp",
+      "bytes": 401454,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-novadent-labs-implants-0e1818.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-novadent-labs-implants-0e1818-1be00b9069.webp",
+      "bytes": 37194,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-10-878609.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-10-878609-afdc147a22.webp",
+      "bytes": 13740,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-11-c9de97.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-11-c9de97-2b361bd5e7.webp",
+      "bytes": 11940,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-12-e93b6d.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-12-e93b6d-a3f4d5742b.webp",
+      "bytes": 271958,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-15-d8111a.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-15-d8111a-3c0820b43c.webp",
+      "bytes": 202422,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-18-ec2534.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-18-ec2534-070fe9463b.webp",
+      "bytes": 193666,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-19-d8ac54.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-19-d8ac54-af069c4812.webp",
+      "bytes": 597390,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-20-cb1ae4.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-20-cb1ae4-38149f0106.webp",
+      "bytes": 3960,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-21-14460f.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-21-14460f-4c35c701a9.webp",
+      "bytes": 113698,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-22-bb15e7.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-22-bb15e7-b5c19ef26d.webp",
+      "bytes": 99882,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-23-0b8b41.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-23-0b8b41-6ea87fe096.webp",
+      "bytes": 261302,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-26-95e7b3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-26-95e7b3-3f30883e4a.webp",
+      "bytes": 155496,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-27-6c42e7.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-27-6c42e7-da46c95c5a.webp",
+      "bytes": 17290,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-29-76c963.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-29-76c963-df675ebcc2.webp",
+      "bytes": 11954,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-3-69de6e.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-3-69de6e-627c636376.webp",
+      "bytes": 13326,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-placeholder-image-4-deefff.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-placeholder-image-4-deefff-44dc6f414c.webp",
+      "bytes": 9308,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-scanner-image-main-e58c3c-p-500.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-scanner-image-main-e58c3c-p-500-8731fcb0c1.webp",
+      "bytes": 8224,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-scanner-image-main-e58c3c-p-800.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-scanner-image-main-e58c3c-p-800-ddbb5e69f7.webp",
+      "bytes": 15938,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/nd-scanner-image-main-e58c3c.webp",
+      "status": "downloaded",
+      "file": "/reference-images/nd-scanner-image-main-e58c3c-0693e647a2.webp",
+      "bytes": 18900,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/occlusal-20splints-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/occlusal-20splints-p-500-a6ffd1ae6a.avif",
+      "bytes": 7124,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/occlusal-20splints.avif",
+      "status": "downloaded",
+      "file": "/reference-images/occlusal-20splints-8171341646.avif",
+      "bytes": 8290,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/open-20vs-20closed-20scanner-20systems-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/open-20vs-20closed-20scanner-20systems-p-500-71e6e630e9.avif",
+      "bytes": 4705,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/open-20vs-20closed-20scanner-20systems.avif",
+      "status": "downloaded",
+      "file": "/reference-images/open-20vs-20closed-20scanner-20systems-206539db4b.avif",
+      "bytes": 7422,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/orthodontic-20and-20invisalign-20integration-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/orthodontic-20and-20invisalign-20integration-p-500-fcf8373b1e.avif",
+      "bytes": 5341,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/orthodontic-20and-20invisalign-20integration.avif",
+      "status": "downloaded",
+      "file": "/reference-images/orthodontic-20and-20invisalign-20integration-4c6107a702.avif",
+      "bytes": 8192,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder-20image-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-20image-p-1080-6f874f323f.avif",
+      "bytes": 21142,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder-20image-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-20image-p-500-fb04016151.avif",
+      "bytes": 7898,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder-20image-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-20image-p-800-ad3f7078f3.avif",
+      "bytes": 13669,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder-20image.avif",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-20image-a9feef50e8.avif",
+      "bytes": 26426,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder-20image.png",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-20image-05c182a4b8.png",
+      "bytes": 1437,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/placeholder.webp",
+      "status": "downloaded",
+      "file": "/reference-images/placeholder-b3f36e7705.webp",
+      "bytes": 39610,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s-20-1-.avif",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-20-1-af98fb2987.avif",
+      "bytes": 68925,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s-20-1-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-20-1-p-1080-5341490509.avif",
+      "bytes": 52751,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s-20-1-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-20-1-p-500-d6022e77e9.avif",
+      "bytes": 22593,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s-20-1-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-20-1-p-800-e0312b16fb.avif",
+      "bytes": 37270,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-p-500-aafe417692.png",
+      "bytes": 11117,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/planmeca-20emerald-20s.png",
+      "status": "downloaded",
+      "file": "/reference-images/planmeca-20emerald-20s-11b6b68de4.png",
+      "bytes": 39215,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/practice-20size-20and-20daily-20patient-20volume-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/practice-20size-20and-20daily-20patient-20volume-p-500-dd5c5821b7.avif",
+      "bytes": 4072,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/practice-20size-20and-20daily-20patient-20volume.avif",
+      "status": "downloaded",
+      "file": "/reference-images/practice-20size-20and-20daily-20patient-20volume-d16f047265.avif",
+      "bytes": 5203,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/primescan-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/primescan-p-1080-5e9514cfbb.avif",
+      "bytes": 16238,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/primescan-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/primescan-p-500-241bca346b.avif",
+      "bytes": 6740,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/primescan-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/primescan-p-800-96b4c97683.avif",
+      "bytes": 11485,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/primescan.avif",
+      "status": "downloaded",
+      "file": "/reference-images/primescan-cc44991ee7.avif",
+      "bytes": 19880,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/removable-1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/removable-1-9237315328.webp",
+      "bytes": 22960,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/removable-2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/removable-2-f7ecc1307e.webp",
+      "bytes": 21804,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/removable-3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/removable-3-37d0d26423.webp",
+      "bytes": 11590,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/scanner-20accuracy-20and-20full-20arch-20performance-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/scanner-20accuracy-20and-20full-20arch-20performance-p-500-1cbffb9ac3.avif",
+      "bytes": 4089,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/scanner-20accuracy-20and-20full-20arch-20performance.avif",
+      "status": "downloaded",
+      "file": "/reference-images/scanner-20accuracy-20and-20full-20arch-20performance-89b035066a.avif",
+      "bytes": 5754,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/shape-20banner-20novenber-p-1080.avif",
+      "status": "downloaded",
+      "file": "/reference-images/shape-20banner-20novenber-p-1080-e60656d91f.avif",
+      "bytes": 103005,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/shape-20banner-20novenber-p-500.avif",
+      "status": "downloaded",
+      "file": "/reference-images/shape-20banner-20novenber-p-500-89731a3777.avif",
+      "bytes": 27175,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/shape-20banner-20novenber-p-800.avif",
+      "status": "downloaded",
+      "file": "/reference-images/shape-20banner-20novenber-p-800-b24cf32f94.avif",
+      "bytes": 59253,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/shape-20banner-20novenber.avif",
+      "status": "downloaded",
+      "file": "/reference-images/shape-20banner-20novenber-8bfa3412e4.avif",
+      "bytes": 151193,
+      "content_type": "image/avif"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/simple-shape-one-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/simple-shape-one-p-500-a2f9576ee8.png",
+      "bytes": 9160,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/simple-shape-one.png",
+      "status": "downloaded",
+      "file": "/reference-images/simple-shape-one-917a0f0a25.png",
+      "bytes": 10929,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/simple-shape-two.png",
+      "status": "downloaded",
+      "file": "/reference-images/simple-shape-two-a540c55c88.png",
+      "bytes": 11991,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/step01.png",
+      "status": "downloaded",
+      "file": "/reference-images/step01-2186f6fdee.png",
+      "bytes": 26726,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/step02.png",
+      "status": "downloaded",
+      "file": "/reference-images/step02-a42949a0a1.png",
+      "bytes": 78216,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/step03.png",
+      "status": "downloaded",
+      "file": "/reference-images/step03-b36dada56e.png",
+      "bytes": 63314,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/support-2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/support-2-66812f51a4.webp",
+      "bytes": 26956,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/support-3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/support-3-8db87f629f.webp",
+      "bytes": 13570,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/tmj.webp",
+      "status": "downloaded",
+      "file": "/reference-images/tmj-ad42d814c9.webp",
+      "bytes": 30608,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/tmj1.webp",
+      "status": "downloaded",
+      "file": "/reference-images/tmj1-067b52fc50.webp",
+      "bytes": 72640,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/tmj2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/tmj2-e0054169f5.webp",
+      "bytes": 87306,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/trios-205-p-500.png",
+      "status": "downloaded",
+      "file": "/reference-images/trios-205-p-500-fc51a25bf8.png",
+      "bytes": 12836,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/trios-205.png",
+      "status": "downloaded",
+      "file": "/reference-images/trios-205-cdaae04b5b.png",
+      "bytes": 41513,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/upgrade-20one.png",
+      "status": "downloaded",
+      "file": "/reference-images/upgrade-20one-dde0b141bd.png",
+      "bytes": 8696,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/upgrade-20two.png",
+      "status": "downloaded",
+      "file": "/reference-images/upgrade-20two-2b7f360a82.png",
+      "bytes": 7939,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/wear2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/wear2-3d1d947394.webp",
+      "bytes": 32126,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/wear3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/wear3-11c35af362.webp",
+      "bytes": 55880,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/what.webp",
+      "status": "downloaded",
+      "file": "/reference-images/what-3ba6d7cfd3.webp",
+      "bytes": 90828,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/whiten2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/whiten2-5e9205d28c.webp",
+      "bytes": 47558,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/whiten3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/whiten3-6f0c714bb5.webp",
+      "bytes": 69866,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/zygomatic-implants2.webp",
+      "status": "downloaded",
+      "file": "/reference-images/zygomatic-implants2-2eda2be960.webp",
+      "bytes": 37714,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/images/zygomatic-implants3.webp",
+      "status": "downloaded",
+      "file": "/reference-images/zygomatic-implants3-1f72e5d911.webp",
+      "bytes": 68384,
+      "content_type": "image/webp"
+    },
+    {
+      "url": "https://novadentlabs.ph/js/jquery.js?site=68e372dfbc8085fe7ef484ac",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://novadentlabs.ph/js/novadent-labs.def2301a.541850ac3235e91d.js",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://px.get-ryze.ai/px.js?key=rz_pk_2dc99f6e17b27ee13263d97caac9ce2e",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "status": "skipped",
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5MKQLLGD",
+      "status": "skipped",
+      "content_type": "application/javascript"
+    }
+  ]
+}

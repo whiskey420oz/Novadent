@@ -1,0 +1,33 @@
+---
+import type { RouteDefinition } from '../data/site';
+
+interface Props {
+  title: string;
+  routes: RouteDefinition[];
+}
+
+const { title, routes } = Astro.props;
+---
+
+{routes.length > 0 && (
+  <section class="directory section-shell" aria-labelledby="directory-title">
+    <div class="directory-heading">
+      <p class="eyebrow">Explore</p>
+      <h2 id="directory-title">{title}</h2>
+    </div>
+    <div class="directory-grid">
+      {routes.map((item, index) => (
+        <a class="directory-card" href={item.path}>
+          <span class="directory-index">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <strong>{item.label}</strong>
+          <span>{item.title}</span>
+          <span class="directory-arrow" aria-hidden="true">
+            ↗
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

@@ -1,0 +1,52 @@
+﻿---
+const serviceLinks = [
+  ['Fixed Prosthetics', '/services/fixed-prosthetics'],
+  ['Removable Prosthetics', '/services/removable-prosthetics'],
+  ['Implants', '/services/implants'],
+  ['Dental Appliances', '/services/dental-appliances'],
+];
+const resourceLinks = [
+  ['Book a Pickup', '/contact/pickup'],
+  ['Submit a Case', '/contact/rx'],
+  ['FAQs', '/support/faq'],
+  ['Blogs', '/blogs'],
+];
+---
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div>
+      <a class="brand footer-brand" href="/">
+        NovaDent
+      </a>
+      <p class="muted">NovaDent Labs Philippines</p>
+    </div>
+    <a class="button" href="/contact">
+      Contact us
+    </a>
+  </div>
+  <div class="footer-grid">
+    <div>
+      <h2>Services</h2>
+      {serviceLinks.map(([label, href]) => (
+        <a href={href}>{label}</a>
+      ))}
+    </div>
+    <div>
+      <h2>Resources</h2>
+      {resourceLinks.map(([label, href]) => (
+        <a href={href}>{label}</a>
+      ))}
+    </div>
+    <div>
+      <h2>Company</h2>
+      <a href="/about-us">About Us</a>
+      <a href="/certifications-compliance">Certifications & Compliance</a>
+      <a href="/privacy-policy">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 NovaDent Labs Philippines. All rights reserved.</span>
+    <span class="muted">Independent website foundation</span>
+  </div>
+</footer>

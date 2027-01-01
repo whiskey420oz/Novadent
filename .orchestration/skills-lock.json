@@ -1,0 +1,41 @@
+﻿{
+    "version":  1,
+    "skills":  {
+                   "adr-authoring":  {
+                                         "path":  ".orchestration/skills/adr-authoring/SKILL.md",
+                                         "source":  "template-authored",
+                                         "version":  "1.0.0",
+                                         "sha256":  "8187b4c586dbe59494c507e138a5f21eda9fa92711e90f0a28434fce321d38bf"
+                                     },
+                   "implementation":  {
+                                          "path":  ".orchestration/skills/implementation/SKILL.md",
+                                          "source":  "template-authored",
+                                          "version":  "1.0.0",
+                                          "sha256":  "d82a9b1caf9194195077336303bc87977640ac71dc0e966b46b87bfcaecfd561"
+                                      },
+                   "release-licensing":  {
+                                             "path":  ".orchestration/skills/release-licensing/SKILL.md",
+                                             "source":  "template-authored",
+                                             "version":  "1.0.0",
+                                             "sha256":  "87f9b160b09745b62dad358e3191ca26000cbed88408229fffc23579bb029b2e"
+                                         },
+                   "requirements-gate":  {
+                                             "path":  ".orchestration/skills/requirements-gate/SKILL.md",
+                                             "source":  "template-authored",
+                                             "version":  "1.0.0",
+                                             "sha256":  "62c90763fd515d072cb119cfc6a2623d3e584400118ab22dc0525d5c2e4f5b5e"
+                                         },
+                   "threat-model-fmea":  {
+                                             "path":  ".orchestration/skills/threat-model-fmea/SKILL.md",
+                                             "source":  "template-authored",
+                                             "version":  "1.0.0",
+                                             "sha256":  "3f4362614eeec924d23fc4e7f114b77e85e9bb51fbe77854a450a64511c8947d"
+                                         },
+                   "verification-evidence":  {
+                                                 "path":  ".orchestration/skills/verification-evidence/SKILL.md",
+                                                 "source":  "template-authored",
+                                                 "version":  "1.0.0",
+                                                 "sha256":  "8eda3de80c17b568280ac7c5b6882115dfe62a638554bd90cbbc0aa89f1ad774"
+                                             }
+               }
+}

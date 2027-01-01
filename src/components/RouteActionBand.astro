@@ -1,0 +1,31 @@
+---
+interface Props {
+  category: string;
+}
+
+const { category } = Astro.props;
+const isSupport = ['support', 'contact', 'scanner-connection'].includes(
+  category,
+);
+const primaryHref = isSupport ? '/contact' : '/products';
+const primaryLabel = isSupport ? 'Contact NovaDent' : 'Explore services';
+---
+
+<section class="route-action-band section-shell" aria-label="Next step">
+  <div>
+    <p class="eyebrow">Next step</p>
+    <h2>
+      {isSupport
+        ? 'Need help with your case?'
+        : 'Built for better practice workflows.'}
+    </h2>
+  </div>
+  <div class="actions">
+    <a class="button" href={primaryHref}>
+      {primaryLabel}
+    </a>
+    <a class="button button-dark-outline" href="/contact">
+      Contact us
+    </a>
+  </div>
+</section>

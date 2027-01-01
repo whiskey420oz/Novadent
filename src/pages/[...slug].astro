@@ -1,0 +1,73 @@
+﻿---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReferenceText from '../components/ReferenceText.astro';
+import RouteActionBand from '../components/RouteActionBand.astro';
+import RouteDirectory from '../components/RouteDirectory.astro';
+import referenceSnapshot from '../data/reference-content.json';
+import { referenceAssets } from '../data/assets';
+import { routeManifest } from '../data/site';
+
+export function getStaticPaths() {
+  const sourcePages = referenceSnapshot.pages.filter(
+    (item) => item.path !== '/',
+  );
+  return sourcePages.map((page) => ({
+    params: { slug: page.path.slice(1) },
+    props: { page },
+  }));
+}
+const { page } = Astro.props;
+const title =
+  page.title || page.headings?.h1?.[0] || 'NovaDent Labs Philippines';
+const description =
+  page.meta?.description ||
+  page.headings?.h1?.[0] ||
+  'NovaDent Labs Philippines';
+const image = page.path.startsWith('/products/')
+  ? referenceAssets.implant
+  : referenceAssets.abstract;
+const category = page.path.split('/').filter(Boolean)[0] || 'content';
+const categoryLabel = category.replaceAll('-', ' ');
+const directoryRoutes =
+  page.path === '/products'
+    ? routeManifest.filter((item) => item.kind === 'product')
+    : page.path === '/support'
+      ? routeManifest.filter(
+          (item) => item.kind === 'support' && item.path !== '/support',
+        )
+      : [];
+const directoryTitle =
+  page.path === '/products' ? 'Find the right solution' : 'Support resources';
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="hero hero-compact section-shell">
+    <div class="hero-copy">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>{categoryLabel}</span>
+      </nav>
+      <p class="eyebrow">{categoryLabel}</p>
+      <h1>{page.headings?.h1?.[0] || title}</h1>
+      <p class="lede">{description}</p>
+    </div>
+    {image && (
+      <img
+        class="hero-image hero-image-small"
+        src={image}
+        alt=""
+        aria-hidden="true"
+        width="720"
+        height="560"
+        loading="eager"
+        decoding="async"
+      />
+    )}
+  </section>
+  <RouteDirectory title={directoryTitle} routes={directoryRoutes} />
+  <section class="section-shell reference-section route-content">
+    <ReferenceText page={page} />
+  </section>
+  <RouteActionBand category={category} />
+</BaseLayout>

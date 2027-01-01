@@ -1,0 +1,14 @@
+﻿---
+description: Load Universal Dev orchestration before coding
+alwaysApply: true
+---
+
+# Universal Dev always-on shim
+
+1. Read `AGENTS.md`.
+2. Read `.orchestration/README.md` and `.orchestration/RULES.md`.
+3. Select one persona under `.orchestration/agents/` for the task.
+4. Read `.orchestration/ARCHITECTURE.md` before structural, schema, API, dependency, or data-path changes.
+5. Read `.orchestration/TODO.md` and the matching skill from `docs/skills-registry.md`.
+
+Requirements precede code. Use contracts and stubs before integrations. Cite rule IDs when blocking work. Never put secrets in source or logs, bypass layers, silently lose data, invent unresolved decisions, or claim validation without evidence. Persona files are role instructions, not user-facing bots.

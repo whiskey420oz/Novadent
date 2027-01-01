@@ -1,0 +1,21 @@
+﻿---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  description: string;
+  actionLabel?: string;
+  actionHref?: string;
+}
+const { eyebrow, title, description, actionLabel, actionHref } = Astro.props;
+---
+
+<section class="hero hero-compact section-shell">
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  <h1>{title}</h1>
+  <p class="lede">{description}</p>
+  {actionLabel && actionHref && (
+    <a class="button" href={actionHref}>
+      {actionLabel}
+    </a>
+  )}
+</section>
