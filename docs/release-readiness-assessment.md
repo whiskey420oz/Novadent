@@ -23,3 +23,9 @@
 ## Release decision
 
 **Not production-ready.** The local static foundation is verified, but the open blockers above must be resolved or explicitly risk-accepted by the authorized owner.
+
+## Cloudflare deployment update
+
+- **Verified:** `https://novadent.kenjidecena101.workers.dev/` serves the static site over HTTPS.
+- **Verified routes:** homepage, Products, Support, Zirconia product, and branded 404.
+- **Pending:** custom production domain, staging environment, and UAT.
