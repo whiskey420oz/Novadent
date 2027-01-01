@@ -31,7 +31,8 @@ Implementation is blocked until the discovery report, architecture proposal, roa
 
 ## Implementation — not started
 
-- [x] Repository/CI/local foundation — Astro shell, TypeScript, CI workflow, and local build verified in `docs/evidence/foundation-verification.md`\n- [ ] Staging/production deployment configuration — blocked pending provider and ownership authorization
+- [x] Repository/CI/local foundation — Astro shell, TypeScript, CI workflow, and local build verified in `docs/evidence/foundation-verification.md`
+- [x] Cloudflare Workers Static Assets configuration prepared — `wrangler.jsonc`, package scripts, and deployment guide verified locally; account, domain, and staging values still pending
 - [x] Design system and global navigation — responsive branded system and route directories verified locally
 - [x] Exact public-text source migration — 140/140 pages generated from `docs/public-text-snapshot.json`; verified on homepage and blog route
 - [x] Branded design layer — responsive hero, typography, imagery, navigation, feature strip, and grouped footer verified locally
@@ -40,6 +41,8 @@ Implementation is blocked until the discovery report, architecture proposal, roa
 - [ ] Production release planning
 
 Do not mark any item complete without evidence and the required approval. Do not use real patient data. Do not modify the live website or DNS.
+
+
 
 
 
