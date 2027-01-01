@@ -1,0 +1,326 @@
+---
+import { referenceAssets } from '../data/assets';
+
+const products = [
+  {
+    number: '01',
+    title: 'Fixed Prosthetics',
+    description:
+      'Our range includes crown and bridge, veneers, in-lay/on-lay, post and core.',
+    href: '/services/fixed-prosthetics',
+    image: referenceAssets.restoration,
+    alt: 'Dental restoration model',
+  },
+  {
+    number: '02',
+    title: 'Appliances',
+    description:
+      'Precision-fit dental appliances designed for comfort, durability, and reliable performance.',
+    href: '/services/dental-appliances',
+    image: referenceAssets.appliance,
+    alt: 'Dental appliance model',
+  },
+  {
+    number: '03',
+    title: 'Implants',
+    description: 'Our implants restore your smile with confidence.',
+    href: '/services/implants',
+    image: referenceAssets.implant,
+    alt: 'Digital render of a dental implant',
+  },
+  {
+    number: '04',
+    title: 'Removable Prosthetics',
+    description: 'Experience the freedom of removable dental solutions.',
+    href: '/services/removable-prosthetics',
+    image: referenceAssets.removable,
+    alt: 'Removable dental prosthetic model',
+  },
+];
+
+const faqs = [
+  [
+    'How to submit cases?',
+    "To submit a case, simply fill out our online form. Ensure all required fields are completed for a smooth process. Once submitted, you'll receive a confirmation email.",
+  ],
+  [
+    'What file formats accepted?',
+    'We accept digital impressions as STL, PLY or OBJ files exported from any major intraoral scanner, CBCT data as DICOM files for implant and guided-surgery cases, and clinical photos as JPG or PNG. Rx forms can be sent as PDF.',
+  ],
+  [
+    'What is the turnaround time?',
+    'Our standard turnaround time is 5–9 business days from receipt. However, this may vary based on the complexity of the case. We recommend checking with our team for specific timelines.',
+  ],
+  [
+    'Can I track my case?',
+    'Yes. Contact us for case updates at any time: call or WhatsApp +63 968 564 3960 or email [email protected] and our team will let you know the status of your case.',
+  ],
+  [
+    'What if I need help?',
+    "If you require assistance, please reach out to our support team. We're here to help you with any questions or concerns. Contact us via the button above for quick support.",
+  ],
+];
+
+const partnerLogos = [
+  referenceAssets.logoAidite,
+  referenceAssets.logoKeystone,
+  referenceAssets.logoAsiga,
+  referenceAssets.logoDentsply,
+  referenceAssets.logoNoritake,
+].filter(Boolean);
+---
+
+<section class="home-introduction section-shell">
+  <div class="section-kicker">01 / The NovaDent difference</div>
+  <div class="split-heading">
+    <h2>
+      Precision in every case. <em>Clarity</em> in every conversation.
+    </h2>
+    <div>
+      <p class="section-lede">
+        NovaDent Labs Philippines is a digital dental laboratory opening in
+        Quezon City in January 2027, serving dentists across Metro Manila and
+        the Philippines.
+      </p>
+      <div class="actions">
+        <a class="button" href="/products">
+          Explore our services
+        </a>
+        <a class="text-link" href="/about-us">
+          About NovaDent <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="intro-media">
+    <img
+      src={referenceAssets.process}
+      alt="Dental laboratory team working with a digital case"
+      loading="lazy"
+      width="1200"
+      height="800"
+    />
+    <div class="intro-caption">Digital workflows / Nationwide support</div>
+  </div>
+</section>
+
+<section class="home-offer">
+  <div class="section-shell offer-grid">
+    <div class="offer-copy">
+      <div class="section-kicker">02 / A smarter workflow</div>
+      <h2>Bring your practice into focus.</h2>
+      <p>
+        Digitize your workflow, improve case accuracy and streamline
+        communication with NovaDent Labs Philippines.
+      </p>
+      <div class="actions">
+        <a class="button button-lime" href="/intraoral-scanners">
+          Learn more
+        </a>
+        <a class="button button-quiet" href="/contact">
+          Contact us
+        </a>
+      </div>
+    </div>
+    <div class="offer-visual">
+      <span class="offer-index">03</span>
+      <img
+        src={referenceAssets.scanner}
+        alt="NovaDent intraoral scanner"
+        loading="lazy"
+        width="720"
+        height="560"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="home-products section-shell">
+  <div class="section-kicker">03 / Our products</div>
+  <div class="split-heading product-heading">
+    <h2>
+      Comprehensive dental solutions <em>for every need.</em>
+    </h2>
+    <p class="section-lede">
+      One digital dental lab partner across every restoration type, with one
+      consistent quality standard.
+    </p>
+  </div>
+  <div class="product-grid">
+    {products.map((product) => (
+      <a class="product-tile" href={product.href}>
+        <div class="product-image">
+          {product.image && (
+            <img src={product.image} alt={product.alt} loading="lazy" />
+          )}
+          <span>{product.number}</span>
+        </div>
+        <div class="product-meta">
+          <h3>{product.title}</h3>
+          <p>{product.description}</p>
+          <span class="text-link">
+            View products <span>↗</span>
+          </span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section class="home-capability">
+  <div class="section-shell capability-grid">
+    <div class="capability-image">
+      <img
+        src={referenceAssets.framework}
+        alt="Dental laboratory framework being refined"
+        loading="lazy"
+        width="1000"
+        height="1000"
+      />
+    </div>
+    <div class="capability-copy">
+      <div class="section-kicker">04 / Built for better outcomes</div>
+      <h2>Technology that supports the human touch.</h2>
+      <p>
+        We prioritize quality and precision in every product we create. Our
+        digital smile design process lets dentists and patients preview
+        restoration outcomes before final fabrication.
+      </p>
+      <div class="capability-stats">
+        <div>
+          <strong>5–9</strong>
+          <span>business-day standard turnaround</span>
+        </div>
+        <div>
+          <strong>₱6k</strong>
+          <span>free shipping threshold</span>
+        </div>
+      </div>
+      <a class="text-link" href="/certifications-compliance">
+        Our approach <span>↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="home-operations section-shell">
+  <div class="section-kicker">05 / The details that matter</div>
+  <div class="operations-heading">
+    <h2>Reliable from pickup to delivery.</h2>
+    <p class="section-lede">
+      Clear processes, careful handling and responsive support keep every case
+      moving with confidence.
+    </p>
+  </div>
+  <div class="operations-grid">
+    <article>
+      <span class="operation-number">01</span>
+      <h3>Case care</h3>
+      <p>
+        From our January 2027 opening, when a case arrives, the driver places it
+        in the designated Dirty Zone. Staff working there wear PPE, including
+        gloves and masks, before opening all boxes and containers to take clear
+        photos for verification. Items are disinfected, dried and entered into
+        the system with their case details and photos for record-keeping.
+      </p>
+    </article>
+    <article>
+      <span class="operation-number">02</span>
+      <h3>Nationwide delivery</h3>
+      <p>
+        Metro Manila practices receive pickup and delivery from our Quezon City
+        lab. Cases outside Metro Manila are shipped nationwide by courier across
+        Luzon, Visayas and Mindanao. Dentists are also welcome to drop off and
+        collect cases at our Quezon City lab.
+      </p>
+      <p class="operation-note">
+        Free shipping on orders ₱6,000 and above. Below that, a flat ₱250 per
+        delivery within Metro Manila; deliveries outside Metro Manila are quoted
+        separately.
+      </p>
+    </article>
+    <article>
+      <span class="operation-number">03</span>
+      <h3>One lab partner</h3>
+      <p>
+        We provide fixed prosthetics including zirconia crowns, emax, PFM and
+        bridges; implant restorations including All-on-X, custom abutments and
+        surgical guides; removable prosthetics including acrylic and Valplast
+        dentures; and dental appliances including night guards, retainers and
+        the proprietary SOMA appliance.
+      </p>
+      <a class="text-link" href="/support/turnaround-times">
+        See turnaround times <span>↗</span>
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="home-price section-shell">
+  <div>
+    <div class="section-kicker">05 / Pricing made clear</div>
+    <h2>
+      Get your price sheet <em>today.</em>
+    </h2>
+  </div>
+  <div>
+    <p>
+      Contact us now for detailed pricing and personalized solutions tailored to
+      your dental practice.
+    </p>
+    <a class="button button-lime" href="/contact">
+      Request pricing <span>↗</span>
+    </a>
+  </div>
+</section>
+
+<section class="home-faq section-shell">
+  <div class="faq-intro">
+    <div class="section-kicker">06 / Support</div>
+    <h2>Questions, answered.</h2>
+    <p>Find answers about the case submission process right here.</p>
+    <a class="text-link" href="/support">
+      Visit support <span>↗</span>
+    </a>
+  </div>
+  <div class="faq-list">
+    {faqs.map(([question, answer], index) => (
+      <details open={index === 0}>
+        <summary>
+          <span>{question}</span>
+          <b>+</b>
+        </summary>
+        <p>{answer}</p>
+      </details>
+    ))}
+  </div>
+</section>
+
+<section class="home-partners">
+  <div class="section-shell">
+    <div class="section-kicker">07 / Our partners</div>
+    <h2>Trusted technology, carefully selected.</h2>
+    <div class="partner-grid">
+      {partnerLogos.map((logo) => (
+        <img src={logo} alt="NovaDent technology partner" loading="lazy" />
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="home-final section-shell">
+  <div class="final-inner">
+    <div class="section-kicker">Ready when you are</div>
+    <h2>
+      Let’s make the next case <em>your best one.</em>
+    </h2>
+    <div class="actions">
+      <a class="button button-lime" href="/contact/rx">
+        Submit a case <span>↗</span>
+      </a>
+      <a class="button button-quiet" href="/contact">
+        Talk to our team
+      </a>
+    </div>
+  </div>
+</section>

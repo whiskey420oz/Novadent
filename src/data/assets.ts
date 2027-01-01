@@ -13,5 +13,13 @@ export const referenceAssets = {
   abstract: asset('https://novadentlabs.ph/images/bg-20element.webp'),
   process: asset('https://novadentlabs.ph/images/img-2036.webp'),
   framework: asset('https://novadentlabs.ph/images/img-2037.webp'),
+  restoration: asset('https://novadentlabs.ph/images/img-2010.webp'),
+  appliance: asset('https://novadentlabs.ph/images/img-2011.webp'),
+  removable: asset('https://novadentlabs.ph/images/img-2012.webp'),
+  logoAidite: asset('https://novadentlabs.ph/images/logo-2001.webp'),
+  logoKeystone: asset('https://novadentlabs.ph/images/logo-2002.webp'),
+  logoAsiga: asset('https://novadentlabs.ph/images/logo-2003.webp'),
+  logoDentsply: asset('https://novadentlabs.ph/images/logo-2004.webp'),
+  logoNoritake: asset('https://novadentlabs.ph/images/logo-2005.webp'),
   partner: asset('https://novadentlabs.ph/images/logo-2001.webp'),
 };

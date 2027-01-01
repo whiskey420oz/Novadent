@@ -1,6 +1,6 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ReferenceText from '../components/ReferenceText.astro';
+import HomeSections from '../components/HomeSections.astro';
 import referenceSnapshot from '../data/reference-content.json';
 import { referenceAssets } from '../data/assets';
 
@@ -68,7 +68,5 @@ const page =
       <span>Resources for dental practices across the Philippines.</span>
     </div>
   </section>
-  <section class="section-shell reference-section homepage-content">
-    <ReferenceText page={page} />
-  </section>
+  <HomeSections />
 </BaseLayout>
