@@ -3,6 +3,7 @@ interface Props {
   page: {
     visible_text?: string;
     main_text?: string;
+    main_blocks?: { tag: string; text: string }[];
   };
 }
 const { page } = Astro.props;
@@ -10,10 +11,20 @@ const lines = (page.main_text || page.visible_text || '')
   .split('\n')
   .map((line) => line.trim())
   .filter(Boolean);
+const blockKinds = new Map(
+  (page.main_blocks ?? []).map((block) => [block.text, block.tag]),
+);
 ---
 
 <div class="reference-text" aria-label="Public reference content">
-  {lines.map((line) => (
-    <p>{line}</p>
-  ))}
+  {lines.map((line) => {
+    const kind = blockKinds.get(line);
+    return kind === 'h1' || kind === 'h2' ? (
+      <h2>{line}</h2>
+    ) : kind === 'h3' ? (
+      <h3>{line}</h3>
+    ) : (
+      <p class:list={{ 'reference-list-item': kind === 'li' }}>{line}</p>
+    );
+  })}
 </div>

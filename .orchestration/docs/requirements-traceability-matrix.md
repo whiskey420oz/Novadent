@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | REQ-001 | `docs/discovery-report.md`, `docs/route-inventory.md` | T-101 route migration | Route audit + link/redirect test | Proposed |
 | REQ-002 | `docs/authorization-register.md` | T-102 content authorization | Owner/content/SEO review | Unknown-TODO |
-| REQ-003 | `docs/discovery-report.md` | T-103 visual/responsive system | Approved viewport screenshots + accessibility tests | Proposed |
+| REQ-003 | `docs/discovery-report.md` | T-103 visual/responsive system | `docs/evidence/premium-visual-refinement.md`, browser screenshots, navigation state check | Lab-verified; full matrix NOT RUN |
 | REQ-004 | ADR-0001 | T-104 platform foundation | Production resource audit | Proposed |
 | REQ-005 | `docs/architecture-proposal.md` | T-105 environments/CI | Staging/production isolation evidence | Proposed |
 | REQ-006 | `docs/approval-checklist.md` | T-106 ownership setup | Access/owner register | Unknown-TODO |
