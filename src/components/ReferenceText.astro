@@ -3,11 +3,9 @@ interface Props {
   page: {
     visible_text?: string;
     main_text?: string;
-    main_blocks?: { tag: string; text: string }[];
   };
 }
 const { page } = Astro.props;
-const blocks = page.main_blocks ?? [];
 const lines = (page.main_text || page.visible_text || '')
   .split('\n')
   .map((line) => line.trim())
@@ -15,21 +13,7 @@ const lines = (page.main_text || page.visible_text || '')
 ---
 
 <div class="reference-text" aria-label="Public reference content">
-  {blocks.length > 0
-    ? blocks.map((block) =>
-        block.tag === 'h1' ? (
-          <h2>{block.text}</h2>
-        ) : block.tag === 'h2' ? (
-          <h2>{block.text}</h2>
-        ) : block.tag === 'h3' ? (
-          <h3>{block.text}</h3>
-        ) : block.tag === 'li' ? (
-          <ul>
-            <li>{block.text}</li>
-          </ul>
-        ) : (
-          <p>{block.text}</p>
-        ),
-      )
-    : lines.map((line) => <p>{line}</p>)}
+  {lines.map((line) => (
+    <p>{line}</p>
+  ))}
 </div>

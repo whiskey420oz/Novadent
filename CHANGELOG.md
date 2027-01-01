@@ -16,3 +16,4 @@
 - Added repeatable generated-route link auditing and release-readiness assessment; confirmed local QA pass and documented dependency/deployment/privacy blockers.
 - Recorded owner authorization for captured content/assets and added the generated internal-link audit to CI.
 - Verified the live Cloudflare Workers deployment across homepage, Products, Support, product detail, and 404 routes.
+- Corrected reference rendering to include every captured main-content line; local coverage audit now reports 23,717/23,717 lines rendered.
