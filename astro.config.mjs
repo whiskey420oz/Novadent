@@ -1,7 +1,7 @@
 ﻿import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://{{PRODUCTION_DOMAIN}}',
+  site: 'https://novadentlabs.cv',
   output: 'static',
   build: { format: 'directory' },
 });

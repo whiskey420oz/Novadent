@@ -32,7 +32,7 @@ Implementation is blocked until the discovery report, architecture proposal, roa
 ## Implementation — not started
 
 - [x] Repository/CI/local foundation — Astro shell, TypeScript, CI workflow, and local build verified in `docs/evidence/foundation-verification.md`
-- [x] Cloudflare Workers Static Assets configuration prepared — `wrangler.jsonc`, package scripts, and deployment guide verified locally; account, domain, and staging values still pending
+- [x] Cloudflare Workers Static Assets configuration prepared - `wrangler.jsonc`, package scripts, deployment guide, and `novadentlabs.cv` canonical URL configured; Cloudflare custom-domain activation still pending
 - [x] Design system and global navigation — responsive branded system and route directories verified locally
 - [x] Exact public-text source migration — 140/140 pages generated from `docs/public-text-snapshot.json`; verified on homepage and blog route
 - [x] Branded design layer — responsive hero, typography, imagery, navigation, feature strip, and grouped footer verified locally

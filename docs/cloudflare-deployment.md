@@ -12,6 +12,7 @@ The repository is configured for Cloudflare **Workers Builds** using static asse
 | Deploy command | `npm run deploy:cf` |
 | Preview command | `npm run preview:cf` |
 | Production branch | `main` |
+| Custom domain | `novadentlabs.cv` |
 
 `npx wrangler deploy` is also valid as the deploy command. `npx wrangler preview` is not the local preview command for this project; use `npm run preview:cf`.
 
@@ -31,6 +32,10 @@ The dry run completed locally and read the generated static assets without deplo
 ## Required account setup
 
 Before production deployment, select the authorized Cloudflare account and configure the production custom domain in Cloudflare. Do not add API tokens or account IDs to the repository. If GitHub-based Workers Builds requests credentials, configure them in Cloudflare/GitHub secrets, not source files.
+
+## Custom domain activation
+
+In the deployed Worker, open **Domains → Add Domain → Custom domain**, enter `novadentlabs.cv`, and complete Cloudflare's DNS validation. If the domain is registered outside Cloudflare, follow the displayed DNS record instructions at the registrar. Do not change existing records until the owner confirms the intended cutover.
 
 ## Environments
 

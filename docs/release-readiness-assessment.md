@@ -29,3 +29,9 @@
 - **Verified:** `https://novadent.kenjidecena101.workers.dev/` serves the static site over HTTPS.
 - **Verified routes:** homepage, Products, Support, Zirconia product, and branded 404.
 - **Pending:** custom production domain, staging environment, and UAT.
+
+## Domain update
+
+- **Intended production domain:** `novadentlabs.cv`
+- **Repository canonical URL:** configured in `astro.config.mjs`
+- **Cloudflare custom-domain activation:** requires dashboard/DNS action; not performed by this session.
